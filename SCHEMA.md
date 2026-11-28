@@ -27,7 +27,6 @@
 | `capabilities` | object | No | Capability flags. See table below. |
 | `stripParams` | string[] | No | Request body parameter names to remove before forwarding to this model (e.g. `["temperature"]` for models that reject it). Only list params the model explicitly rejects with a 400. |
 | `pricingTiers` | PricingTier[] | No | Tiered pricing overrides. |
-| `verified` | object | No | `{ "at": "YYYY-MM-DD", "how": ["call", "type", "price"] }`. Written only by the daily verification run, never by hand: `at` is the day of the last confirmation. Routerly proposes only models that carry it. Exception: virtual aliases of a local provider (`omniroute`) carry the record of the verification done by the product. |
 
 ## ModelCapabilities
 
@@ -85,18 +84,23 @@ If no official page states the figure, leave `contextWindow` out and write `{ "u
 
 ## Official pricing sources
 
+Each row is the official page that states the prices and models of the provider. Every value is read there, never from memory.
+
 | Provider | URL |
 |----------|-----|
-| OpenAI | https://openai.com/api/pricing |
-| Anthropic | https://www.anthropic.com/pricing |
-| Google Gemini | https://ai.google.dev/pricing |
-| Mistral | https://mistral.ai/technology/#pricing |
-| Cohere | https://cohere.com/pricing |
-| xAI | https://x.ai/api |
+| OpenAI | https://developers.openai.com/api/docs/pricing |
+| Anthropic | https://platform.claude.com/docs/en/about-claude/pricing |
+| Google Gemini | https://ai.google.dev/gemini-api/docs/pricing |
+| Mistral | https://docs.mistral.ai/inference/pricing |
+| Cohere | https://docs.cohere.com/docs/models |
+| xAI | https://docs.x.ai/developers/models |
 | DeepSeek | https://api-docs.deepseek.com/quick_start/pricing |
-| Groq | https://groq.com/pricing |
-| Together | https://www.together.ai/pricing |
-| Perplexity | https://docs.perplexity.ai/guides/pricing |
-| AWS Bedrock | https://aws.amazon.com/bedrock/pricing |
+| Groq | https://console.groq.com/docs/models |
+| Together | https://docs.together.ai/docs/serverless-models |
+| Perplexity | https://docs.perplexity.ai/docs/getting-started/pricing |
+| Fireworks | https://fireworks.ai/pricing |
+| Cerebras | https://www.cerebras.ai/pricing |
+| AWS Bedrock | https://aws.amazon.com/bedrock/pricing/ |
 | Google Vertex | https://cloud.google.com/vertex-ai/generative-ai/pricing |
+| Azure OpenAI | https://azure.microsoft.com/pricing/details/cognitive-services/openai-service/ |
 | Ollama Cloud | https://ollama.com/api/tags (models, capabilities); prices: https://ollama.com/pricing (plans only, no per-token rates) |
