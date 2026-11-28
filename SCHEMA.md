@@ -19,7 +19,7 @@
 |-------|------|----------|-------------|
 | `id` | string | Yes | Exact model ID sent to the provider API. |
 | `input` | number | Yes* | USD per 1M input tokens. *Absent together with `output` when no price is published; never write 0 for an unknown price. |
-| `output` | number | Yes* | USD per 1M output tokens. *See `input`. |
+| `output` | number | Yes* | USD per 1M output tokens. *See `input`. Embedding models write `0`: they produce no output tokens. |
 | `cache` | number | No | USD per 1M cached input tokens (prompt cache read). |
 | `cacheWrite` | number | No | USD per 1M cache-write input tokens (Anthropic only). |
 | `contextWindow` | number | No | Maximum context size in tokens. |
@@ -104,3 +104,5 @@ Each row is the official page that states the prices and models of the provider.
 | Google Vertex | https://cloud.google.com/vertex-ai/generative-ai/pricing |
 | Azure OpenAI | https://azure.microsoft.com/pricing/details/cognitive-services/openai-service/ |
 | Ollama Cloud | https://ollama.com/api/tags (models, capabilities); prices: https://ollama.com/pricing (plans only, no per-token rates) |
+| DeepInfra | https://api.deepinfra.com/v1/openai/models (models, prices, context, tags); model pages https://deepinfra.com/<model id>. The billed price is the list price `x (1 - discount)` of the model's `metadata.discount` (promotional pricing, shown on the model page) |
+| zerogpu | https://api.zerogpu.ai/v1/models (models, prices per token, context, capabilities); route per model: https://docs.zerogpu.ai/api-reference/models/<slug>.md (slug = name with dots replaced by dashes) |

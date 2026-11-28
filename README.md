@@ -88,7 +88,7 @@ every instance reads the `stable` file unless the operator picks another channel
 needs its own catalog, the daily job removes `default`, and `versions` then sends each Routerly
 version to its file.
 
-Some providers appear only in the files of the versions that support them (`omniroute`: 0.6.1 and later).
+Some providers appear only in the files of the versions that support them (`omniroute`, `deepinfra`, `zerogpu`: 0.6.1 and later).
 
 There is one file per distinct catalog. A refresh edits the existing file. A new file appears only
 when a version range needs a catalog that differs. Files that no channel or range uses are removed.
@@ -101,6 +101,10 @@ Every value in this catalog is read on the provider's official page, and its sou
 and context windows in [capabilities-sources.json](capabilities-sources.json), prices on the pages listed in
 [SCHEMA.md](SCHEMA.md). No real calls and no provider keys are used to fill the catalog.
 
+`deepinfra` and `zerogpu` are generated at every daily run from their public model lists (no key, no model
+call). Their models, prices and capabilities come only from those lists; a zerogpu model enters only when its
+documentation page lists `POST /chat/completions` or `POST /embeddings`. The sources are recorded the same way.
+
 An unattended or scheduled session (no person answering) never commits and never pushes here. It
 reports what it found instead.
 
@@ -109,6 +113,9 @@ reports what it found instead.
 A job run by the maintainer once a day:
 
 - reads the official pricing and model pages, and applies a value only when the page states it;
+- regenerates the `deepinfra` and `zerogpu` entries from their public model lists. When a list cannot be read,
+  is empty, or has less than half the models of the previous entry, the previous entry is kept and the run
+  reports it;
 - removes models that the provider no longer serves;
 - updates the files in place, with checksums, `updatedAt` and `capabilities-sources.json`;
 - runs the checks below, and publishes nothing if one fails;
@@ -195,6 +202,8 @@ matching adapter, so a version without it cannot use the provider.
 | `cerebras` | Cerebras |
 | `ollama` | Ollama (local) |
 | `omniroute` | OmniRoute (local gateway, virtual routing aliases, no price). Only in files for 0.6.1 and later |
+| `deepinfra` | DeepInfra (chat and embedding models from its public model list, billed price). Only in files for 0.6.1 and later |
+| `zerogpu` | zerogpu (chat and embedding models from its public model list; route from the model's documentation page). Only in files for 0.6.1 and later |
 | `ollama-cloud` | Ollama Cloud (ollama.com, Bearer API key). Only in the `next` file |
 | `custom` | User-defined endpoint |
 | `azure-openai` | Azure OpenAI |
