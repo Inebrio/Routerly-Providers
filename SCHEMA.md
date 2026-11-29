@@ -103,6 +103,6 @@ Each row is the official page that states the prices and models of the provider.
 | AWS Bedrock | https://aws.amazon.com/bedrock/pricing/ |
 | Google Vertex | https://cloud.google.com/vertex-ai/generative-ai/pricing |
 | Azure OpenAI | https://azure.microsoft.com/pricing/details/cognitive-services/openai-service/ |
-| Ollama Cloud | https://ollama.com/api/tags (models, capabilities); prices: https://ollama.com/pricing (plans only, no per-token rates) |
+| Ollama Cloud | https://ollama.com/api/tags (models, capabilities); per-token prices on each model page https://ollama.com/library/<model> (`:cloud` and dated tags share the page and the digest, so the base page is the source). https://ollama.com/pricing lists plans only. Without a published price (ROUT-917, Nov 29 2026): `nemotron-3-nano:30b`. Retired, `deprecated: true`, no price: `minimax-m2.7` (page says retired Nov 9 2026), `mistral-large-3:675b` (model page answers 404, not in api/tags) |
 | DeepInfra | https://api.deepinfra.com/v1/openai/models (models, prices, context, tags); model pages https://deepinfra.com/<model id>. The billed price is the list price `x (1 - discount)` of the model's `metadata.discount` (promotional pricing, shown on the model page) |
 | zerogpu | https://api.zerogpu.ai/v1/models (models, prices per token, context, capabilities); route per model: https://docs.zerogpu.ai/api-reference/models/<slug>.md (slug = name with dots replaced by dashes) |

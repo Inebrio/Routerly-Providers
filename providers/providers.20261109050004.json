@@ -2818,7 +2818,10 @@
           "thinking": true,
           "functionCalling": true
         },
-        "contextWindow": 1000000
+        "contextWindow": 1000000,
+        "input": 1.32,
+        "output": 3.96,
+        "cache": 0.044
       },
       {
         "id": "deepseek-v4.1-flash",
@@ -2838,7 +2841,10 @@
           "vision": true,
           "functionCalling": true
         },
-        "contextWindow": 1000000
+        "contextWindow": 1000000,
+        "input": 0.3,
+        "output": 1.2,
+        "cache": 0.006
       },
       {
         "id": "gemma4:31b",
@@ -2847,7 +2853,10 @@
           "vision": true,
           "functionCalling": true
         },
-        "contextWindow": 256000
+        "contextWindow": 256000,
+        "input": 0.14,
+        "output": 0.4,
+        "cache": 0.05
       },
       {
         "id": "glm-5.2",
@@ -2971,7 +2980,8 @@
         "capabilities": {
           "thinking": true,
           "functionCalling": true
-        }
+        },
+        "deprecated": true
       },
       {
         "id": "minimax-m3",
@@ -3000,7 +3010,8 @@
         "capabilities": {
           "vision": true,
           "functionCalling": true
-        }
+        },
+        "deprecated": true
       },
       {
         "id": "mistral-large-4",
