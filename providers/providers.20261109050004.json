@@ -2832,7 +2832,8 @@
           "vision": true,
           "functionCalling": true
         },
-        "contextWindow": 1000000
+        "contextWindow": 1000000,
+        "cache": 0.006
       },
       {
         "id": "deepseek-v4.1-flash:1017",
@@ -2912,7 +2913,7 @@
       {
         "id": "kimi-k2.6",
         "input": 0.95,
-        "output": 4.0,
+        "output": 4,
         "capabilities": {
           "thinking": true,
           "vision": true,
@@ -2923,7 +2924,7 @@
       {
         "id": "kimi-k2.7-code",
         "input": 0.95,
-        "output": 4.0,
+        "output": 4,
         "capabilities": {
           "thinking": true,
           "vision": true,
@@ -2933,8 +2934,8 @@
       },
       {
         "id": "kimi-k3",
-        "input": 3.0,
-        "output": 15.0,
+        "input": 3,
+        "output": 15,
         "capabilities": {
           "thinking": true,
           "vision": true,
@@ -2944,8 +2945,8 @@
       },
       {
         "id": "kimi-k3.1-pro",
-        "input": 2.0,
-        "output": 10.0,
+        "input": 2,
+        "output": 10,
         "capabilities": {
           "thinking": true,
           "vision": true,
@@ -3055,7 +3056,7 @@
       {
         "id": "nemotron-3-ultra",
         "input": 0.1,
-        "output": 3.0,
+        "output": 3,
         "capabilities": {
           "thinking": true,
           "functionCalling": true
