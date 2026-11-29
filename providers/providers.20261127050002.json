@@ -10,15 +10,7 @@
         "capabilities": {
           "vision": true
         },
-        "cacheWrite": 2.5,
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
-        }
+        "cacheWrite": 2.5
       },
       {
         "id": "gpt-6.2-astra",
@@ -28,15 +20,7 @@
         "capabilities": {
           "vision": true
         },
-        "cacheWrite": 10,
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
-        }
+        "cacheWrite": 10
       },
       {
         "id": "gpt-realtime-1.5",
@@ -81,15 +65,7 @@
             "output": 15,
             "cache": 0.2
           }
-        ],
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
-        }
+        ]
       },
       {
         "id": "gpt-6-luna",
@@ -109,15 +85,7 @@
             "output": 0.75,
             "cache": 0.02
           }
-        ],
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
-        }
+        ]
       },
       {
         "id": "gpt-6-sol",
@@ -137,43 +105,19 @@
             "output": 15,
             "cache": 0.4
           }
-        ],
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
-        }
+        ]
       },
       {
         "id": "gpt-5-search-api",
         "input": 1.25,
         "output": 10,
-        "cache": 0.125,
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
-        }
+        "cache": 0.125
       },
       {
         "id": "chat-latest",
         "input": 5,
         "output": 30,
-        "cache": 0.5,
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
-        }
+        "cache": 0.5
       },
       {
         "id": "gpt-5-pro",
@@ -217,15 +161,7 @@
             "output": 75,
             "cache": 2
           }
-        ],
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
-        }
+        ]
       },
       {
         "id": "gpt-realtime-2.1-mini",
@@ -271,15 +207,7 @@
             "output": 1.8,
             "cache": 0.04
           }
-        ],
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
-        }
+        ]
       },
       {
         "id": "gpt-5.6-terra",
@@ -299,15 +227,7 @@
             "output": 18,
             "cache": 0.4
           }
-        ],
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
-        }
+        ]
       },
       {
         "id": "gpt-5.6-sol",
@@ -327,15 +247,7 @@
             "output": 30,
             "cache": 0.8
           }
-        ],
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
-        }
+        ]
       },
       {
         "id": "gpt-5.5",
@@ -354,15 +266,7 @@
             "output": 45,
             "cache": 1
           }
-        ],
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
-        }
+        ]
       },
       {
         "id": "gpt-5.5-pro",
@@ -395,15 +299,7 @@
             "output": 22.5,
             "cache": 0.5
           }
-        ],
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
-        }
+        ]
       },
       {
         "id": "gpt-5.4-pro",
@@ -427,14 +323,6 @@
         "contextWindow": 400000,
         "capabilities": {
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -445,14 +333,6 @@
         "contextWindow": 400000,
         "capabilities": {
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -473,14 +353,6 @@
         "contextWindow": 400000,
         "capabilities": {
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -491,14 +363,6 @@
         "contextWindow": 400000,
         "capabilities": {
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -509,14 +373,6 @@
         "contextWindow": 400000,
         "capabilities": {
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -527,14 +383,6 @@
         "contextWindow": 400000,
         "capabilities": {
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -545,14 +393,6 @@
         "contextWindow": 400000,
         "capabilities": {
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -563,14 +403,6 @@
         "contextWindow": 1047576,
         "capabilities": {
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -581,14 +413,6 @@
         "contextWindow": 1047576,
         "capabilities": {
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -599,14 +423,6 @@
         "contextWindow": 128000,
         "capabilities": {
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -617,14 +433,6 @@
         "contextWindow": 128000,
         "capabilities": {
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -646,15 +454,7 @@
         "input": 2,
         "output": 8,
         "cache": 0.5,
-        "contextWindow": 200000,
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
-        }
+        "contextWindow": 200000
       },
       {
         "id": "o1",
@@ -671,14 +471,6 @@
         "contextWindow": 8191,
         "capabilities": {
           "embedding": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -688,14 +480,6 @@
         "contextWindow": 8191,
         "capabilities": {
           "embedding": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -705,14 +489,6 @@
         "contextWindow": 8191,
         "capabilities": {
           "embedding": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -720,15 +496,7 @@
         "input": 1,
         "output": 5,
         "cache": 0.05,
-        "cacheWrite": 1.25,
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
-        }
+        "cacheWrite": 1.25
       }
     ]
   },
@@ -745,14 +513,6 @@
         "capabilities": {
           "thinking": true,
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -800,15 +560,7 @@
             "cache": 0.05
           }
         ],
-        "contextWindow": 1000000,
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
-        }
+        "contextWindow": 1000000
       },
       {
         "id": "claude-sonnet-5-5",
@@ -820,15 +572,7 @@
           "thinking": true,
           "vision": true
         },
-        "contextWindow": 1000000,
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
-        }
+        "contextWindow": 1000000
       },
       {
         "id": "claude-opus-5-5",
@@ -840,14 +584,6 @@
         "capabilities": {
           "thinking": true,
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -873,14 +609,6 @@
         "capabilities": {
           "thinking": true,
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -893,14 +621,6 @@
         "capabilities": {
           "thinking": true,
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -913,14 +633,6 @@
         "capabilities": {
           "thinking": true,
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -946,14 +658,6 @@
         "capabilities": {
           "thinking": true,
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -966,14 +670,6 @@
         "capabilities": {
           "thinking": true,
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -986,14 +682,6 @@
         "capabilities": {
           "thinking": true,
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -1006,14 +694,6 @@
         "capabilities": {
           "thinking": true,
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -1026,14 +706,6 @@
         "capabilities": {
           "thinking": true,
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -1046,14 +718,6 @@
         "capabilities": {
           "thinking": true,
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -1066,14 +730,6 @@
         "capabilities": {
           "thinking": true,
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -1085,14 +741,6 @@
         "contextWindow": 200000,
         "capabilities": {
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -1966,14 +1614,6 @@
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true
-        },
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
         }
       },
       {
@@ -2000,15 +1640,7 @@
         "input": 1.32,
         "output": 3.96,
         "cache": 0.022,
-        "contextWindow": 1000000,
-        "verified": {
-          "at": "2026-11-28",
-          "how": [
-            "call",
-            "type",
-            "price"
-          ]
-        }
+        "contextWindow": 1000000
       },
       {
         "id": "deepseek-chat",

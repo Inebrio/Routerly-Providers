@@ -16,7 +16,7 @@ https://raw.githubusercontent.com/Inebrio/Routerly-Providers/main/
 - [Repository layout](#repository-layout)
 - [How Routerly picks a file](#how-routerly-picks-a-file)
 - [Channels and versions](#channels-and-versions)
-- [Verified changes only](#verified-changes-only)
+- [Official sources only](#official-sources-only)
 - [Daily job](#daily-job)
 - [Updating the catalog](#updating-the-catalog)
 - [Model entry format](#model-entry-format)
@@ -88,21 +88,22 @@ every instance reads the `stable` file unless the operator picks another channel
 needs its own catalog, the daily job removes `default`, and `versions` then sends each Routerly
 version to its file.
 
-Some providers appear only in the files of the versions that support them (`omniroute`: 0.6.1 and later).
+Some providers appear only in the files of the versions that support them (`omniroute`, `deepinfra`, `zerogpu`: 0.6.1 and later).
 
 There is one file per distinct catalog. A refresh edits the existing file. A new file appears only
 when a version range needs a catalog that differs. Files that no channel or range uses are removed.
 
 `index.json` holds only the fields above.
 
-## Verified changes only
+## Official sources only
 
-New models, price changes and `verified` records reach this catalog only after verification: an
-official source for the value, and for `verified` a real call to the model plus its official price.
+Every value in this catalog is read on the provider's official page, and its source is recorded: capabilities
+and context windows in [capabilities-sources.json](capabilities-sources.json), prices on the pages listed in
+[SCHEMA.md](SCHEMA.md). No real calls and no provider keys are used to fill the catalog.
 
-`verified` is `{ "at": "YYYY-MM-DD", "how": ["call", "type", "price"] }`. Routerly proposes and
-imports only models that carry it. Never write it by hand. Exception: virtual aliases of a local provider
-(`omniroute`) carry the record of the verification done by the product.
+`deepinfra` and `zerogpu` are generated at every daily run from their public model lists (no key, no model
+call). Their models, prices and capabilities come only from those lists; a zerogpu model enters only when its
+documentation page lists `POST /chat/completions` or `POST /embeddings`. The sources are recorded the same way.
 
 An unattended or scheduled session (no person answering) never commits and never pushes here. It
 reports what it found instead.
@@ -112,7 +113,9 @@ reports what it found instead.
 A job run by the maintainer once a day:
 
 - reads the official pricing and model pages, and applies a value only when the page states it;
-- verifies models with a real call and the official price, and sets or removes `verified`;
+- regenerates the `deepinfra` and `zerogpu` entries from their public model lists. When a list cannot be read,
+  is empty, or has less than half the models of the previous entry, the previous entry is kept and the run
+  reports it;
 - removes models that the provider no longer serves;
 - updates the files in place, with checksums, `updatedAt` and `capabilities-sources.json`;
 - runs the checks below, and publishes nothing if one fails;
@@ -120,28 +123,28 @@ A job run by the maintainer once a day:
 
 ## Updating the catalog
 
-For a manual change (a price, a deprecation, a new provider key):
+For a manual change (a price, a new model, a deprecation, a new provider key), use `scripts/catalog.mjs`.
+It edits each file of the `stable` and `next` channels that holds the provider, recomputes the checksums
+and `updatedAt`, and runs both checks (see [Validation](#validation)). If a check fails, it restores the
+files and writes nothing:
 
-1. Edit the file that `channels.stable` names. If `channels.next` names another file, apply the change
-   there too.
-2. Recompute the checksum and bump `updatedAt`:
+```bash
+node scripts/catalog.mjs set-price openai gpt-4o input 2.5 --source https://developers.openai.com/api/docs/pricing
+node scripts/catalog.mjs add-model openai model.json --source https://developers.openai.com/api/docs/pricing
+node scripts/catalog.mjs deprecate openai gpt-4o
+node scripts/catalog.mjs add-provider custom-key https://example.com/v1
+```
 
-   ```bash
-   node scripts/catalog.mjs sync-checksum providers/providers.YYYYMMDDHHMMSS.json
-   ```
-
-3. Run both checks (see [Validation](#validation)) and push to `main`.
-
-`scripts/catalog.mjs` also has `current-file`, `deprecate`, `add-provider`, `set-price` and
-`add-model`. The last two refuse to run unless `ROUTERLY_CATALOG_VERIFIED=1` states that you verified
-the value.
+`set-price` and `add-model` require `--source`: the https URL of the official page that states the value.
+Without it the script exits 1. `add-model` records the source of the model in `capabilities-sources.json`;
+`set-price` prints it, so put it in the commit message. Then push to `main`.
 
 Rules:
 
 - Never rename or remove a provider key: operator configurations use it.
 - Do not delete a model by hand. Set `"deprecated": true`: existing configurations keep working and the
-  model is hidden from new projects. Only the daily job removes models, after verification shows the
-  provider no longer serves them.
+  model is hidden from new projects. Only the daily job removes models, after it finds that the provider
+  no longer serves them.
 - Prices are USD per 1 million tokens, read on the official page (URLs in [SCHEMA.md](SCHEMA.md)),
   never from memory.
 - Every capability value needs a source in `capabilities-sources.json`. An absent flag means unknown.
@@ -167,8 +170,7 @@ The root of a catalog file is `{ [providerKey]: ProviderEntry }`. Models are lis
         "capabilities": { "vision": true, "functionCalling": true },
         "pricingTiers": [
           { "metric": "context_tokens", "above": 200000, "input": 5.0, "output": 15.0 }
-        ],
-        "verified": { "at": "2026-11-27", "how": ["call", "type", "price"] }
+        ]
       }
     ]
   }
@@ -200,6 +202,8 @@ matching adapter, so a version without it cannot use the provider.
 | `cerebras` | Cerebras |
 | `ollama` | Ollama (local) |
 | `omniroute` | OmniRoute (local gateway, virtual routing aliases, no price). Only in files for 0.6.1 and later |
+| `deepinfra` | DeepInfra (chat and embedding models from its public model list, billed price). Only in files for 0.6.1 and later |
+| `zerogpu` | zerogpu (chat and embedding models from its public model list; route from the model's documentation page). Only in files for 0.6.1 and later |
 | `ollama-cloud` | Ollama Cloud (ollama.com, Bearer API key). Only in the `next` file |
 | `custom` | User-defined endpoint |
 | `azure-openai` | Azure OpenAI |
@@ -214,7 +218,7 @@ own deployment.
 CI runs the same checks. Run them before pushing:
 
 ```bash
-node scripts/validate.mjs validate        # JSON, checksums, schema
+node scripts/validate.mjs validate        # JSON, checksums, schema (a model field not listed in SCHEMA.md fails)
 node scripts/check-capabilities.mjs       # capability values and context windows have a source
 node scripts/validate.mjs resolve 0.6.0   # the file a Routerly version reads
 node scripts/validate.mjs resolve 0.6.1 next
