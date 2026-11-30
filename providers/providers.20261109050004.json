@@ -3172,8 +3172,8 @@
     "models": [
       {
         "id": "beam",
-        "input": 0,
-        "output": 0,
+        "input": 0.125,
+        "output": 0.4,
         "capabilities": {
           "thinking": true,
           "functionCalling": true
@@ -3182,8 +3182,6 @@
       },
       {
         "id": "deepseek-v4-pro:0813",
-        "input": 0,
-        "output": 0,
         "capabilities": {
           "thinking": true,
           "functionCalling": true
@@ -3192,8 +3190,8 @@
       },
       {
         "id": "deepseek-v4.1-flash",
-        "input": 0,
-        "output": 0,
+        "input": 0.3,
+        "output": 1.2,
         "capabilities": {
           "thinking": true,
           "vision": true,
@@ -3203,8 +3201,6 @@
       },
       {
         "id": "deepseek-v4.1-flash:1017",
-        "input": 0,
-        "output": 0,
         "capabilities": {
           "thinking": true,
           "vision": true,
@@ -3214,8 +3210,6 @@
       },
       {
         "id": "gemma4:31b",
-        "input": 0,
-        "output": 0,
         "capabilities": {
           "thinking": true,
           "vision": true,
@@ -3225,8 +3219,8 @@
       },
       {
         "id": "glm-5.2",
-        "input": 0,
-        "output": 0,
+        "input": 1.4,
+        "output": 4.4,
         "capabilities": {
           "thinking": true,
           "functionCalling": true
@@ -3235,8 +3229,8 @@
       },
       {
         "id": "glm-5.3",
-        "input": 0,
-        "output": 0,
+        "input": 1.4,
+        "output": 4.4,
         "capabilities": {
           "thinking": true,
           "functionCalling": true
@@ -3245,8 +3239,8 @@
       },
       {
         "id": "glm-5.3-flash",
-        "input": 0,
-        "output": 0,
+        "input": 0.15,
+        "output": 0.5,
         "capabilities": {
           "thinking": true,
           "vision": true,
@@ -3256,8 +3250,8 @@
       },
       {
         "id": "gpt-oss:120b",
-        "input": 0,
-        "output": 0,
+        "input": 0.15,
+        "output": 0.6,
         "capabilities": {
           "thinking": true,
           "functionCalling": true
@@ -3266,8 +3260,8 @@
       },
       {
         "id": "gpt-oss:20b",
-        "input": 0,
-        "output": 0,
+        "input": 0.07,
+        "output": 0.3,
         "capabilities": {
           "thinking": true,
           "functionCalling": true
@@ -3276,8 +3270,8 @@
       },
       {
         "id": "kimi-k2.6",
-        "input": 0,
-        "output": 0,
+        "input": 0.95,
+        "output": 4.0,
         "capabilities": {
           "thinking": true,
           "vision": true,
@@ -3287,8 +3281,8 @@
       },
       {
         "id": "kimi-k2.7-code",
-        "input": 0,
-        "output": 0,
+        "input": 0.95,
+        "output": 4.0,
         "capabilities": {
           "thinking": true,
           "vision": true,
@@ -3298,8 +3292,8 @@
       },
       {
         "id": "kimi-k3",
-        "input": 0,
-        "output": 0,
+        "input": 3.0,
+        "output": 15.0,
         "capabilities": {
           "thinking": true,
           "vision": true,
@@ -3309,8 +3303,8 @@
       },
       {
         "id": "kimi-k3.1-pro",
-        "input": 0,
-        "output": 0,
+        "input": 2.0,
+        "output": 10.0,
         "capabilities": {
           "thinking": true,
           "vision": true,
@@ -3320,8 +3314,8 @@
       },
       {
         "id": "mimo-v2.6-flash",
-        "input": 0,
-        "output": 0,
+        "input": 0.14,
+        "output": 0.28,
         "capabilities": {
           "thinking": true,
           "vision": true,
@@ -3331,8 +3325,8 @@
       },
       {
         "id": "mimo-v2.6-pro",
-        "input": 0,
-        "output": 0,
+        "input": 0.435,
+        "output": 0.87,
         "capabilities": {
           "thinking": true,
           "vision": true,
@@ -3342,8 +3336,6 @@
       },
       {
         "id": "minimax-m2.7",
-        "input": 0,
-        "output": 0,
         "capabilities": {
           "thinking": true,
           "functionCalling": true
@@ -3351,8 +3343,8 @@
       },
       {
         "id": "minimax-m3",
-        "input": 0,
-        "output": 0,
+        "input": 0.6,
+        "output": 2.4,
         "capabilities": {
           "thinking": true,
           "vision": true,
@@ -3362,8 +3354,8 @@
       },
       {
         "id": "minimax-m3.1-flash",
-        "input": 0,
-        "output": 0,
+        "input": 0.15,
+        "output": 0.6,
         "capabilities": {
           "thinking": true,
           "vision": true,
@@ -3373,8 +3365,6 @@
       },
       {
         "id": "mistral-large-3:675b",
-        "input": 0,
-        "output": 0,
         "capabilities": {
           "vision": true,
           "functionCalling": true
@@ -3382,8 +3372,8 @@
       },
       {
         "id": "mistral-large-4",
-        "input": 0,
-        "output": 0,
+        "input": 0.7,
+        "output": 2.1,
         "capabilities": {
           "thinking": true,
           "vision": true,
@@ -3393,8 +3383,8 @@
       },
       {
         "id": "muse-spark-open",
-        "input": 0,
-        "output": 0,
+        "input": 1.25,
+        "output": 4.25,
         "capabilities": {
           "thinking": true,
           "vision": true,
@@ -3404,8 +3394,6 @@
       },
       {
         "id": "nemotron-3-nano:30b",
-        "input": 0,
-        "output": 0,
         "capabilities": {
           "thinking": true,
           "functionCalling": true
@@ -3413,8 +3401,8 @@
       },
       {
         "id": "nemotron-3-super",
-        "input": 0,
-        "output": 0,
+        "input": 0.015,
+        "output": 0.6,
         "capabilities": {
           "thinking": true,
           "functionCalling": true
@@ -3423,8 +3411,8 @@
       },
       {
         "id": "nemotron-3-ultra",
-        "input": 0,
-        "output": 0,
+        "input": 0.1,
+        "output": 3.0,
         "capabilities": {
           "thinking": true,
           "functionCalling": true

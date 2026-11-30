@@ -12,9 +12,9 @@
   "providers": {
     "providers/providers.20261109050004.json": {
       "createdAt": "2026-11-09T05:00:03Z",
-      "updatedAt": "2026-11-28T05:00:01Z",
+      "updatedAt": "2026-11-28T21:14:37Z",
       "checksum": {
-        "sha256": "8522b662aa1a995b5ce39deba38762d26ca5f4a179b28e3e21d57ddc74221cf0"
+        "sha256": "333e9f10df7b8bda87e0058572b3a1246676b216912677207966c015aaf039c9"
       },
       "range": ">=0.6.1-0",
       "forVersion": "0.6.1"
