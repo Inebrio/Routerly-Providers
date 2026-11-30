@@ -1017,6 +1017,11 @@
         "value": true,
         "source": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
         "checked": "2026-11-09"
+      },
+      "contextWindow": {
+        "value": 200000,
+        "source": "https://platform.claude.com/docs/en/models/overview",
+        "checked": "2026-11-30"
       }
     },
     "claude-sonnet-5": {
@@ -3415,6 +3420,1684 @@
       "contextWindow": {
         "unavailable": "no figure read from an official source",
         "checked": "2026-11-28"
+      }
+    }
+  },
+  "deepinfra": {
+    "deepseek-ai/DeepSeek-V3": {
+      "contextWindow": {
+        "value": 163840,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3-14B": {
+      "contextWindow": {
+        "value": 40960,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "moonshotai/Kimi-K3.1-Pro": {
+      "contextWindow": {
+        "value": 1048576,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "ByteDance/Seed-2.0-pro": {
+      "contextWindow": {
+        "value": 256000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "deepseek-ai/DeepSeek-V4-Flash-0731": {
+      "contextWindow": {
+        "value": 1048576,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "ByteDance/Seed-2.0-code": {
+      "contextWindow": {
+        "value": 256000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "microsoft/phi-4": {
+      "contextWindow": {
+        "value": 16384,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "openai/gpt-oss-120b": {
+      "contextWindow": {
+        "value": 131072,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3.8-Max": {
+      "contextWindow": {
+        "value": 256000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen4-Max": {
+      "contextWindow": {
+        "value": 1000000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "zai-org/GLM-4.7": {
+      "contextWindow": {
+        "value": 202752,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Sao10K/L3.1-70B-Euryale-v2.2": {
+      "contextWindow": {
+        "value": 131072,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "anthropic/claude-opus-5-5": {
+      "contextWindow": {
+        "value": 1000000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3-32B": {
+      "contextWindow": {
+        "value": 40960,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "google/gemma-3-27b-it": {
+      "contextWindow": {
+        "value": 131072,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "google/gemma-4-31B-it": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "BAAI/bge-base-en-v1.5": {
+      "contextWindow": {
+        "value": 512,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "deepseek-ai/DeepSeek-V3.1": {
+      "contextWindow": {
+        "value": 163840,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3-Embedding-0.6B": {
+      "contextWindow": {
+        "value": 32768,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen2.5-72B-Instruct": {
+      "contextWindow": {
+        "value": 32768,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "google/gemini-3.5-flash": {
+      "contextWindow": {
+        "value": 1000000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "nvidia/NVIDIA-Nemotron-3.5-Lightning": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "intfloat/multilingual-e5-large-instruct": {
+      "contextWindow": {
+        "value": 512,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "deepseek-ai/DeepSeek-R1-0528": {
+      "contextWindow": {
+        "value": 163840,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "MiniMaxAI/MiniMax-M3": {
+      "contextWindow": {
+        "value": 524288,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+      "contextWindow": {
+        "value": 1048576,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "mistralai/Mistral-Small-3.2-24B-Instruct-2506": {
+      "contextWindow": {
+        "value": 128000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "google/gemini-3.1-pro": {
+      "contextWindow": {
+        "value": 1000000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3-VL-235B-A22B-Instruct": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3-30B-A3B": {
+      "contextWindow": {
+        "value": 40960,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "deepseek-ai/DeepSeek-V4-Flash": {
+      "contextWindow": {
+        "value": 1048576,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "anthropic/claude-sonnet-5": {
+      "contextWindow": {
+        "value": 1000000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "nvidia/NVIDIA-Nemotron-3.5-Super-VL": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3.5-27B": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "intfloat/multilingual-e5-large": {
+      "contextWindow": {
+        "value": 512,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "meta-llama/Llama-4-Scout-17B-16E-Instruct": {
+      "contextWindow": {
+        "value": 327680,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "deepseek-ai/DeepSeek-V4-Pro": {
+      "contextWindow": {
+        "value": 1048576,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "zai-org/GLM-5.2": {
+      "contextWindow": {
+        "value": 1048576,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "BAAI/bge-m3-multi": {
+      "contextWindow": {
+        "value": 512,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "anthropic/claude-opus-5": {
+      "contextWindow": {
+        "value": 1000000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "google/gemini-3.1-flash-lite": {
+      "contextWindow": {
+        "value": 1000000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "anthropic/claude-fable-5": {
+      "contextWindow": {
+        "value": 1000000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "moonshotai/Kimi-K2.6": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "tencent/Hy4": {
+      "contextWindow": {
+        "value": 1048576,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "inclusionAI/Ling-3.0-flash": {
+      "contextWindow": {
+        "value": 131072,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "shibing624/text2vec-base-chinese": {
+      "contextWindow": {
+        "value": 512,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "RadixArk/DaisyRose-27B": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo": {
+      "contextWindow": {
+        "value": 131072,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "nvidia/llama-nemotron-embed-vl-1b-v2": {
+      "contextWindow": {
+        "value": 10240,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "inclusionAI/LingSante-3.1-air-VL": {
+      "contextWindow": {
+        "value": 131072,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3-Embedding-8B": {
+      "contextWindow": {
+        "value": 32768,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "deepseek-ai/DeepSeek-V4-Pro-0813": {
+      "contextWindow": {
+        "value": 1048576,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "meta-llama/Llama-3.3-70B-Instruct-Turbo": {
+      "contextWindow": {
+        "value": 131072,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "intfloat/e5-base-v2": {
+      "contextWindow": {
+        "value": 512,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "mistralai/Mistral-Small-24B-Instruct-2501": {
+      "contextWindow": {
+        "value": 32768,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "openai/gpt-oss-20b": {
+      "contextWindow": {
+        "value": 131072,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "sentence-transformers/multi-qa-mpnet-base-dot-v1": {
+      "contextWindow": {
+        "value": 512,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3.8-27B": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3.5-9B": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "BAAI/bge-large-en-v1.5": {
+      "contextWindow": {
+        "value": 512,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "anthropic/claude-sonnet-4-6": {
+      "contextWindow": {
+        "value": 1000000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "thenlper/gte-base": {
+      "contextWindow": {
+        "value": 512,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "thenlper/gte-large": {
+      "contextWindow": {
+        "value": 512,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "anthropic/claude-opus-4-7": {
+      "contextWindow": {
+        "value": 1000000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3.7-Max": {
+      "contextWindow": {
+        "value": 256000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "google/gemini-2.5-flash": {
+      "contextWindow": {
+        "value": 1000000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "XiaomiMiMo/MiMo-V2.6-Flash": {
+      "contextWindow": {
+        "value": 1048576,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "BAAI/bge-m3": {
+      "contextWindow": {
+        "value": 8192,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "thinkingmachines/Inkling-2-Small": {
+      "contextWindow": {
+        "value": 1048576,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "deepseek-ai/DeepSeek-V3.2": {
+      "contextWindow": {
+        "value": 163840,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "google/gemma-4-31B-it-turbo": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "google/gemini-3.7-flash": {
+      "contextWindow": {
+        "value": 1000000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "google/gemini-2.5-pro": {
+      "contextWindow": {
+        "value": 1000000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "meta-llama/Llama-Guard-4-12B": {
+      "contextWindow": {
+        "value": 163840,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "openai/gpt-oss-120b-Ultra": {
+      "contextWindow": {
+        "value": 131072,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "zai-org/GLM-4.6": {
+      "contextWindow": {
+        "value": 202752,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "anthropic/claude-opus-4-8": {
+      "contextWindow": {
+        "value": 1000000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "tencent/Hy4-flash": {
+      "contextWindow": {
+        "value": 1048576,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3-Embedding-4B": {
+      "contextWindow": {
+        "value": 32768,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3.8-Flash": {
+      "contextWindow": {
+        "value": 1000000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "google/gemma-4-31B-it-Ultra": {
+      "contextWindow": {
+        "value": 131072,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3.5-35B-A3B": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "XiaomiMiMo/MiMo-V2.6-Pro": {
+      "contextWindow": {
+        "value": 1048576,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "google/gemma-4-26B-A4B-it": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "thinkingmachines/Inkling-Small": {
+      "contextWindow": {
+        "value": 524288,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3.6-35B-A3B": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "mistralai/Mistral-Nemo-Instruct-2407": {
+      "contextWindow": {
+        "value": 131072,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3-VL-30B-A3B-Instruct": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "sentence-transformers/all-MiniLM-L12-v2": {
+      "contextWindow": {
+        "value": 512,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "inclusionAI/Ling-3.0-flash-VL": {
+      "contextWindow": {
+        "value": 131072,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "sentence-transformers/paraphrase-MiniLM-L6-v2": {
+      "contextWindow": {
+        "value": 512,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "thinkingmachines/Inkling-2-Mini": {
+      "contextWindow": {
+        "value": 1048576,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "anthropic/claude-haiku-4-5": {
+      "contextWindow": {
+        "value": 200000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "google/gemma-3-12b-it": {
+      "contextWindow": {
+        "value": 131072,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "BAAI/bge-en-icl": {
+      "contextWindow": {
+        "value": 8192,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "deepseek-ai/DeepSeek-V4.1-Flash": {
+      "contextWindow": {
+        "value": 1048576,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "zai-org/GLM-5.3-Flash": {
+      "contextWindow": {
+        "value": 1048576,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "sentence-transformers/clip-ViT-B-32": {
+      "contextWindow": {
+        "value": 77,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3.6-27B": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "moonshotai/Kimi-K3": {
+      "contextWindow": {
+        "value": 1048576,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "zai-org/GLM-5.3": {
+      "contextWindow": {
+        "value": 1048576,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "BAAI/bge-m3-multi-8k": {
+      "contextWindow": {
+        "value": 8192,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp": {
+      "contextWindow": {
+        "value": 1048576,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "sentence-transformers/clip-ViT-B-32-multilingual-v1": {
+      "contextWindow": {
+        "value": 512,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "meta-models/Muse-Glimmer-30B": {
+      "contextWindow": {
+        "value": 131072,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3-235B-A22B-Instruct-2507": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3.5-397B-A17B": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "anthropic/claude-sonnet-5-5": {
+      "contextWindow": {
+        "value": 1000000,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "sentence-transformers/all-MiniLM-L6-v2": {
+      "contextWindow": {
+        "value": 512,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "intfloat/e5-large-v2": {
+      "contextWindow": {
+        "value": 512,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "google/gemma-3-4b-it": {
+      "contextWindow": {
+        "value": 131072,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Qwen/Qwen3-Next-80B-A3B-Instruct": {
+      "contextWindow": {
+        "value": 262144,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "sentence-transformers/all-mpnet-base-v2": {
+      "contextWindow": {
+        "value": 512,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      },
+      "embedding": {
+        "value": true,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "Sao10K/L3-8B-Lunaris-v1-Turbo": {
+      "contextWindow": {
+        "value": 8192,
+        "source": "https://api.deepinfra.com/v1/openai/models",
+        "checked": "2026-11-30"
+      }
+    }
+  },
+  "zerogpu": {
+    "llama-3.1-8b-instruct-fast": {
+      "contextWindow": {
+        "value": 131072,
+        "source": "https://api.zerogpu.ai/v1/models",
+        "checked": "2026-11-30"
+      }
+    },
+    "qwen3-30b-a3b-fp8": {
+      "contextWindow": {
+        "value": 32768,
+        "source": "https://api.zerogpu.ai/v1/models",
+        "checked": "2026-11-30"
+      },
+      "functionCalling": {
+        "value": true,
+        "source": "https://api.zerogpu.ai/v1/models",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://api.zerogpu.ai/v1/models",
+        "checked": "2026-11-30"
+      }
+    }
+  },
+  "minimax": {
+    "MiniMax-M3.1-Flash": {
+      "contextWindow": {
+        "value": 1000000,
+        "source": "https://platform.minimax.io/docs/guides/text-generation.md",
+        "checked": "2026-11-30"
+      },
+      "functionCalling": {
+        "value": true,
+        "source": "https://platform.minimax.io/docs/guides/text-generation.md",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://platform.minimax.io/docs/guides/text-generation.md",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://platform.minimax.io/docs/guides/text-generation.md",
+        "checked": "2026-11-30"
+      }
+    },
+    "MiniMax-M3": {
+      "contextWindow": {
+        "value": 1000000,
+        "source": "https://platform.minimax.io/docs/guides/text-generation.md",
+        "checked": "2026-11-30"
+      },
+      "functionCalling": {
+        "value": true,
+        "source": "https://platform.minimax.io/docs/guides/text-generation.md",
+        "checked": "2026-11-30"
+      },
+      "vision": {
+        "value": true,
+        "source": "https://platform.minimax.io/docs/guides/text-generation.md",
+        "checked": "2026-11-30"
+      },
+      "thinking": {
+        "value": true,
+        "source": "https://platform.minimax.io/docs/guides/text-generation.md",
+        "checked": "2026-11-30"
       }
     }
   }

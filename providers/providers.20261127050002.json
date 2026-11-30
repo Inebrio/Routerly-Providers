@@ -690,7 +690,7 @@
         "output": 25,
         "cache": 0.5,
         "cacheWrite": 6.25,
-        "contextWindow": 1000000,
+        "contextWindow": 200000,
         "capabilities": {
           "thinking": true,
           "vision": true

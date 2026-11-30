@@ -12,18 +12,18 @@
   "providers": {
     "providers/providers.20261109050004.json": {
       "createdAt": "2026-11-09T05:00:03Z",
-      "updatedAt": "2026-11-29T05:34:33Z",
+      "updatedAt": "2026-11-30T05:00:01Z",
       "checksum": {
-        "sha256": "d50e19660ad2c347d9c5f57e1cf93c97a98126766538cc5d52288c1906a1e0f0"
+        "sha256": "6eeec8f86298cfd9ac002ffbb6dc7afc262810245a2a443c24923adf28144a03"
       },
       "range": ">=0.6.1-0",
       "forVersion": "0.6.1"
     },
     "providers/providers.20261127050002.json": {
       "createdAt": "2026-11-27T05:00:01Z",
-      "updatedAt": "2026-11-28T12:11:17Z",
+      "updatedAt": "2026-11-30T05:00:01Z",
       "checksum": {
-        "sha256": "416e6457e130518c24a52b9237afa6334dbb0b8cb34ad39c8a634846aa373cba"
+        "sha256": "bacf502886d7ee146048d61ceeff10166aec67284a759dc97d57a1451454e022"
       },
       "range": ">=0.3.0",
       "tags": "v0.3.0..v0.6.0"
