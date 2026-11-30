@@ -52,13 +52,15 @@ function satisfies(version, range) {
 }
 
 // --- schema validation (SCHEMA.md field reference, structural subset) ---
-const VERIFIED_HOW = ["call", "type", "price"];
-function isVerifiedRecord(v) {
-  return typeof v?.at === "string" && /^\d{4}-\d{2}-\d{2}/.test(v.at) &&
-    Array.isArray(v.how) && v.how.length > 0 && v.how.every((h) => VERIFIED_HOW.includes(h));
+// The fields a model entry may carry are the rows of the ModelEntry table in SCHEMA.md: any other field is an error.
+function readModelFields() {
+  const section = readFileSync(path.join(ROOT, "SCHEMA.md"), "utf8").split("\n## ModelEntry")[1]?.split("\n## ")[0] ?? "";
+  const fields = [...section.matchAll(/^\|\s*`(\w+)`\s*\|/gm)].map((m) => m[1]);
+  if (!fields.includes("id")) throw new Error("cannot read ModelEntry fields from SCHEMA.md");
+  return new Set(fields);
 }
 
-function validateCatalog(file, data, errors) {
+function validateCatalog(file, data, allowedFields, errors) {
   for (const [providerKey, entry] of Object.entries(data)) {
     const p = `${file}:${providerKey}`;
     if (typeof entry.endpoint !== "string") errors.push(`${p}: endpoint must be a string`);
@@ -77,8 +79,8 @@ function validateCatalog(file, data, errors) {
         if (typeof model.input !== "number") errors.push(`${mp}: input must be a number, together with output`);
         if (typeof model.output !== "number") errors.push(`${mp}: output must be a number, together with input`);
       }
-      if (model.verified !== undefined && !isVerifiedRecord(model.verified)) {
-        errors.push(`${mp}: verified must be {at: "YYYY-MM-DD", how: [call|type|price]}`);
+      for (const field of Object.keys(model)) {
+        if (!allowedFields.has(field)) errors.push(`${mp}: field "${field}" is not in SCHEMA.md`);
       }
       if (model.pricingTiers) {
         for (const [j, tier] of model.pricingTiers.entries()) {
@@ -146,9 +148,15 @@ function cmdValidate() {
   }
 
   // 3. schema-validate every catalog file (providers/*.json)
+  let allowedFields = null;
+  try {
+    allowedFields = readModelFields();
+  } catch (e) {
+    errors.push(e.message);
+  }
   for (const f of jsonFiles) {
-    if (f.startsWith("providers/") && parsed[f]) {
-      validateCatalog(f, parsed[f], errors);
+    if (f.startsWith("providers/") && parsed[f] && allowedFields) {
+      validateCatalog(f, parsed[f], allowedFields, errors);
     }
   }
   if (!errors.some((e) => e.startsWith("providers/"))) {
