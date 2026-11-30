@@ -205,6 +205,7 @@ matching adapter, so a version without it cannot use the provider.
 | `deepinfra` | DeepInfra (chat and embedding models from its public model list, billed price). Only in files for 0.6.1 and later |
 | `zerogpu` | zerogpu (chat and embedding models from its public model list; route from the model's documentation page). Only in files for 0.6.1 and later |
 | `ollama-cloud` | Ollama Cloud (ollama.com, Bearer API key). Only in the `next` file |
+| `minimax` | MiniMax (api.minimax.io, Bearer API key). Only in the `next` file |
 | `custom` | User-defined endpoint |
 | `azure-openai` | Azure OpenAI |
 | `bedrock` | AWS Bedrock |
