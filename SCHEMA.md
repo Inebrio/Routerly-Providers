@@ -27,6 +27,7 @@
 | `capabilities` | object | No | Capability flags. See table below. |
 | `stripParams` | string[] | No | Request body parameter names to remove before forwarding to this model (e.g. `["temperature"]` for models that reject it). Only list params the model explicitly rejects with a 400. |
 | `pricingTiers` | PricingTier[] | No | Tiered pricing overrides. |
+| `pricingSchedule` | PriceWindow[] | No | Time-of-day prices: while a window is active its prices replace `input`/`output`/`cache`. Read by Routerly 0.6.2 and later. |
 
 ## ModelCapabilities
 
@@ -79,6 +80,24 @@ If no official page states the figure, leave `contextWindow` out and write `{ "u
 | `input` | number | Yes | Override input price above threshold. |
 | `output` | number | Yes | Override output price above threshold. |
 | `cache` | number | No | Override cache price above threshold. |
+
+## PriceWindow
+
+Same shape Routerly stores on a model (`cost.pricingSchedule`), so field names differ from the model entry.
+Windows of one model share one timezone and must not overlap; outside every window the model's base price applies.
+A model with `pricingTiers` needs `pricingTiers` (same shape as Routerly's, `inputPerMillion`/`outputPerMillion`) in every window.
+
+| Field | Type | Required | Description |
+|-------|------|----------|-------------|
+| `label` | string | No | Name of the window (e.g. `"off-peak"`). |
+| `days` | string[] | No | Days the window starts on: `mon`..`sun`. Absent = every day. |
+| `from` | string | Yes | Local start `HH:MM`, included. |
+| `to` | string | Yes | Local end `HH:MM` or `24:00`, excluded. `from` > `to` crosses midnight. |
+| `timezone` | string | Yes | IANA timezone, e.g. `"UTC"`. |
+| `inputPerMillion` | number | Yes | USD per 1M input tokens in the window. |
+| `outputPerMillion` | number | Yes | USD per 1M output tokens in the window. |
+| `cachePerMillion` | number | No | USD per 1M cached input tokens in the window. |
+| `cacheWritePerMillion` | number | No | USD per 1M cache-write tokens in the window. |
 
 ---
 
