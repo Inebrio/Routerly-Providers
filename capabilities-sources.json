@@ -811,6 +811,48 @@
         "unavailable": "no figure read from an official source",
         "checked": "2026-11-27"
       }
+    },
+    "gpt-6.3-astra": {
+      "contextWindow": {
+        "unavailable": "pricing page states price only, not context window; not fetched this run",
+        "checked": "2026-12-21"
+      }
+    },
+    "gpt-6-cyber": {
+      "contextWindow": {
+        "unavailable": "pricing page states price only, not context window; not fetched this run",
+        "checked": "2026-12-21"
+      }
+    },
+    "gpt-6-rosalind": {
+      "contextWindow": {
+        "unavailable": "pricing page states price only, not context window; not fetched this run",
+        "checked": "2026-12-21"
+      }
+    },
+    "gpt-rosalind-research": {
+      "contextWindow": {
+        "unavailable": "pricing page states price only, not context window; not fetched this run",
+        "checked": "2026-12-21"
+      }
+    },
+    "gpt-rosalind-discovery": {
+      "contextWindow": {
+        "unavailable": "pricing page states price only, not context window; not fetched this run",
+        "checked": "2026-12-21"
+      }
+    },
+    "gpt-6.2-astra-law": {
+      "contextWindow": {
+        "unavailable": "pricing page states price only, not context window; not fetched this run",
+        "checked": "2026-12-21"
+      }
+    },
+    "gpt-6-astra-law": {
+      "contextWindow": {
+        "unavailable": "pricing page states price only, not context window; not fetched this run",
+        "checked": "2026-12-21"
+      }
     }
   },
   "anthropic": {
@@ -1090,6 +1132,12 @@
         "value": true,
         "source": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
         "checked": "2026-11-09"
+      }
+    },
+    "claude-mythos-5-2": {
+      "contextWindow": {
+        "unavailable": "pricing page states price only, not context window; not fetched this run",
+        "checked": "2026-12-21"
       }
     }
   },
@@ -1790,6 +1838,30 @@
         "unavailable": "alias not confirmed: dated page codestral-2508 states 128k, no page names the -latest alias",
         "checked": "2026-11-17"
       }
+    },
+    "mistral-5-nano": {
+      "contextWindow": {
+        "unavailable": "pricing page states price only, not context window; not fetched this run",
+        "checked": "2026-12-21"
+      }
+    },
+    "mistral-5-flash": {
+      "contextWindow": {
+        "unavailable": "pricing page states price only, not context window; not fetched this run",
+        "checked": "2026-12-21"
+      }
+    },
+    "deepseek-v4.1-flash-1017": {
+      "contextWindow": {
+        "unavailable": "pricing page states price only, not context window; not fetched this run",
+        "checked": "2026-12-21"
+      }
+    },
+    "mistral-7b": {
+      "contextWindow": {
+        "unavailable": "pricing page states price only, not context window; not fetched this run",
+        "checked": "2026-12-21"
+      }
     }
   },
   "cohere": {
@@ -2178,6 +2250,12 @@
         "source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
         "checked": "2026-11-09"
       }
+    },
+    "openai/gpt-oss-safeguard-20b": {
+      "contextWindow": {
+        "unavailable": "pricing page states price only, not context window; not fetched this run",
+        "checked": "2026-12-21"
+      }
     }
   },
   "together": {
@@ -2431,6 +2509,18 @@
         "value": true,
         "source": "https://docs.together.ai/docs/serverless-models",
         "checked": "2026-11-09"
+      }
+    },
+    "deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+      "contextWindow": {
+        "unavailable": "pricing page states price only, not context window; not fetched this run",
+        "checked": "2026-12-21"
+      }
+    },
+    "stepfun-ai/Step-5": {
+      "contextWindow": {
+        "unavailable": "pricing page states price only, not context window; not fetched this run",
+        "checked": "2026-12-21"
       }
     }
   },

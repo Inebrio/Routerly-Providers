@@ -3,6 +3,41 @@
     "endpoint": "https://api.openai.com/v1",
     "models": [
       {
+        "id": "gpt-6-astra-law",
+        "input": 10,
+        "output": 50
+      },
+      {
+        "id": "gpt-6.2-astra-law",
+        "input": 8,
+        "output": 40
+      },
+      {
+        "id": "gpt-rosalind-discovery",
+        "input": 5,
+        "output": 25
+      },
+      {
+        "id": "gpt-rosalind-research",
+        "input": 5,
+        "output": 25
+      },
+      {
+        "id": "gpt-6-rosalind",
+        "input": 10,
+        "output": 50
+      },
+      {
+        "id": "gpt-6-cyber",
+        "input": 20,
+        "output": 100
+      },
+      {
+        "id": "gpt-6.3-astra",
+        "input": 8,
+        "output": 40
+      },
+      {
         "id": "gpt-6.2-sol",
         "input": 2,
         "output": 10,
@@ -123,7 +158,8 @@
         "id": "gpt-5-pro",
         "input": 15,
         "output": 120,
-        "contextWindow": 400000
+        "contextWindow": 400000,
+        "deprecated": true
       },
       {
         "id": "gpt-5.2-pro",
@@ -181,13 +217,15 @@
         "id": "o1-pro",
         "input": 150,
         "output": 600,
-        "contextWindow": 200000
+        "contextWindow": 200000,
+        "deprecated": true
       },
       {
         "id": "o3-pro",
         "input": 20,
         "output": 80,
-        "contextWindow": 200000
+        "contextWindow": 200000,
+        "deprecated": true
       },
       {
         "id": "gpt-5.6-luna",
@@ -231,8 +269,8 @@
       },
       {
         "id": "gpt-5.6-sol",
-        "input": 4,
-        "output": 20,
+        "input": 5,
+        "output": 30,
         "cache": 0.4,
         "cacheWrite": 5,
         "contextWindow": 400000,
@@ -373,7 +411,8 @@
         "contextWindow": 400000,
         "capabilities": {
           "vision": true
-        }
+        },
+        "deprecated": true
       },
       {
         "id": "gpt-5-mini",
@@ -383,7 +422,8 @@
         "contextWindow": 400000,
         "capabilities": {
           "vision": true
-        }
+        },
+        "deprecated": true
       },
       {
         "id": "gpt-5-nano",
@@ -393,7 +433,8 @@
         "contextWindow": 400000,
         "capabilities": {
           "vision": true
-        }
+        },
+        "deprecated": true
       },
       {
         "id": "gpt-4.1",
@@ -454,7 +495,8 @@
         "input": 2,
         "output": 8,
         "cache": 0.5,
-        "contextWindow": 200000
+        "contextWindow": 200000,
+        "deprecated": true
       },
       {
         "id": "o1",
@@ -503,6 +545,11 @@
   "anthropic": {
     "endpoint": "https://api.anthropic.com",
     "models": [
+      {
+        "id": "claude-mythos-5-2",
+        "input": 8,
+        "output": 40
+      },
       {
         "id": "claude-fable-5-2",
         "input": 8,
@@ -949,8 +996,8 @@
       },
       {
         "id": "gemini-4-carbon",
-        "input": 2,
-        "output": 10,
+        "input": 4,
+        "output": 20,
         "cache": 0.1
       },
       {
@@ -977,7 +1024,8 @@
         "input": 2,
         "output": 10,
         "cache": 0.1,
-        "contextWindow": 1048576
+        "contextWindow": 1048576,
+        "deprecated": true
       },
       {
         "id": "gemini-3.7-flash",
@@ -1109,6 +1157,26 @@
     "endpoint": "https://api.mistral.ai/v1",
     "models": [
       {
+        "id": "mistral-7b",
+        "input": 0.25,
+        "output": 0.25
+      },
+      {
+        "id": "deepseek-v4.1-flash-1017",
+        "input": 0.3,
+        "output": 1.2
+      },
+      {
+        "id": "mistral-5-flash",
+        "input": 0.21,
+        "output": 0.6
+      },
+      {
+        "id": "mistral-5-nano",
+        "input": 0.105,
+        "output": 0.3
+      },
+      {
         "id": "mistral-large-4",
         "input": 0.7,
         "output": 2.1,
@@ -1210,7 +1278,8 @@
       {
         "id": "codestral-latest",
         "input": 0.3,
-        "output": 0.9
+        "output": 0.9,
+        "deprecated": true
       },
       {
         "id": "open-mixtral-8x7b",
@@ -1664,6 +1733,11 @@
     "endpoint": "https://api.groq.com/openai/v1",
     "models": [
       {
+        "id": "openai/gpt-oss-safeguard-20b",
+        "input": 0.17,
+        "output": 0.36
+      },
+      {
         "id": "qwen/qwen3.8-27b",
         "input": 0.8,
         "output": 4,
@@ -1678,15 +1752,15 @@
       },
       {
         "id": "openai/gpt-oss-120b",
-        "input": 0.15,
-        "output": 0.6,
+        "input": 0.33,
+        "output": 0.71,
         "cache": 0.075,
         "contextWindow": 128000
       },
       {
         "id": "openai/gpt-oss-20b",
-        "input": 0.075,
-        "output": 0.3,
+        "input": 0.17,
+        "output": 0.36,
         "cache": 0.0375,
         "contextWindow": 128000
       },
@@ -1751,6 +1825,16 @@
   "together": {
     "endpoint": "https://api.together.xyz/v1",
     "models": [
+      {
+        "id": "stepfun-ai/Step-5",
+        "input": 1,
+        "output": 2.7
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "input": 0.24,
+        "output": 0.96
+      },
       {
         "id": "gpt-oss-120b",
         "input": 0.15,
@@ -1900,8 +1984,8 @@
       },
       {
         "id": "zai-org/GLM-5.3",
-        "input": 1.4,
-        "output": 4.4,
+        "input": 1.26,
+        "output": 3.96,
         "cache": 0.26,
         "contextWindow": 1048575
       },
@@ -1995,13 +2079,15 @@
         "id": "accounts/fireworks/models/deepseek-v4-pro",
         "input": 1.74,
         "output": 3.48,
-        "cache": 0.145
+        "cache": 0.145,
+        "deprecated": true
       },
       {
         "id": "accounts/fireworks/models/kimi-k2-instruct-0905",
         "input": 0.95,
         "output": 4,
-        "cache": 0.16
+        "cache": 0.16,
+        "deprecated": true
       },
       {
         "id": "accounts/fireworks/models/gpt-oss-120b",
@@ -2013,7 +2099,8 @@
         "id": "accounts/fireworks/models/gpt-oss-20b",
         "input": 0.07,
         "output": 0.3,
-        "cache": 0.007
+        "cache": 0.007,
+        "deprecated": true
       }
     ]
   },
