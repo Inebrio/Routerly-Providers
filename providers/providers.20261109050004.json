@@ -2050,11 +2050,74 @@
         "id": "deepseek-flash",
         "input": 0.3,
         "output": 1.2,
-        "cache": 0.003,
+        "cache": 0.006,
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true
-        }
+        },
+        "pricingSchedule": [
+          {
+            "label": "off-peak",
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "from": "00:00",
+            "to": "01:00",
+            "timezone": "UTC",
+            "inputPerMillion": 0.15,
+            "outputPerMillion": 0.6,
+            "cachePerMillion": 0.003
+          },
+          {
+            "label": "off-peak",
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "from": "04:00",
+            "to": "06:00",
+            "timezone": "UTC",
+            "inputPerMillion": 0.15,
+            "outputPerMillion": 0.6,
+            "cachePerMillion": 0.003
+          },
+          {
+            "label": "off-peak",
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "from": "10:00",
+            "to": "24:00",
+            "timezone": "UTC",
+            "inputPerMillion": 0.15,
+            "outputPerMillion": 0.6,
+            "cachePerMillion": 0.003
+          },
+          {
+            "label": "off-peak",
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "from": "00:00",
+            "to": "24:00",
+            "timezone": "UTC",
+            "inputPerMillion": 0.15,
+            "outputPerMillion": 0.6,
+            "cachePerMillion": 0.003
+          }
+        ]
       },
       {
         "id": "deepseek-v4-flash-vision-exp",
@@ -2079,11 +2142,74 @@
         "id": "deepseek-v4-pro",
         "input": 1.32,
         "output": 3.96,
-        "cache": 0.022,
+        "cache": 0.044,
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true
-        }
+        },
+        "pricingSchedule": [
+          {
+            "label": "off-peak",
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "from": "00:00",
+            "to": "01:00",
+            "timezone": "UTC",
+            "inputPerMillion": 0.66,
+            "outputPerMillion": 1.98,
+            "cachePerMillion": 0.022
+          },
+          {
+            "label": "off-peak",
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "from": "04:00",
+            "to": "06:00",
+            "timezone": "UTC",
+            "inputPerMillion": 0.66,
+            "outputPerMillion": 1.98,
+            "cachePerMillion": 0.022
+          },
+          {
+            "label": "off-peak",
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "from": "10:00",
+            "to": "24:00",
+            "timezone": "UTC",
+            "inputPerMillion": 0.66,
+            "outputPerMillion": 1.98,
+            "cachePerMillion": 0.022
+          },
+          {
+            "label": "off-peak",
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "from": "00:00",
+            "to": "24:00",
+            "timezone": "UTC",
+            "inputPerMillion": 0.66,
+            "outputPerMillion": 1.98,
+            "cachePerMillion": 0.022
+          }
+        ]
       },
       {
         "id": "deepseek-chat",

@@ -91,6 +91,18 @@ function validateCatalog(file, data, allowedFields, errors) {
           if (typeof tier.output !== "number") errors.push(`${tp}: output required (number)`);
         }
       }
+      if (model.pricingSchedule !== undefined) {
+        if (!Array.isArray(model.pricingSchedule)) errors.push(`${mp}: pricingSchedule must be an array`);
+        else for (const [j, w] of model.pricingSchedule.entries()) {
+          const wp = `${mp}.pricingSchedule[${j}]`;
+          if (!/^([01]\d|2[0-3]):[0-5]\d$/.test(w.from)) errors.push(`${wp}: from must be HH:MM`);
+          if (!/^(([01]\d|2[0-3]):[0-5]\d|24:00)$/.test(w.to) || w.to === "00:00") errors.push(`${wp}: to must be HH:MM or 24:00`);
+          if (typeof w.timezone !== "string" || !w.timezone) errors.push(`${wp}: timezone required (IANA name)`);
+          if (typeof w.inputPerMillion !== "number") errors.push(`${wp}: inputPerMillion required (number)`);
+          if (typeof w.outputPerMillion !== "number") errors.push(`${wp}: outputPerMillion required (number)`);
+          if (w.days !== undefined && !(Array.isArray(w.days) && w.days.every(x => ["mon", "tue", "wed", "thu", "fri", "sat", "sun"].includes(x)))) errors.push(`${wp}: days must list mon..sun`);
+        }
+      }
     }
   }
 }
