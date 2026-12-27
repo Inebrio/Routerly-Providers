@@ -35,7 +35,9 @@
       {
         "id": "gpt-6.3-astra",
         "input": 8,
-        "output": 40
+        "output": 40,
+        "cache": 0.4,
+        "cacheWrite": 10.0
       },
       {
         "id": "gpt-6.2-sol",
@@ -271,8 +273,8 @@
         "id": "gpt-5.6-sol",
         "input": 5,
         "output": 30,
-        "cache": 0.4,
-        "cacheWrite": 5,
+        "cache": 0.5,
+        "cacheWrite": 6.25,
         "contextWindow": 400000,
         "capabilities": {
           "vision": true
@@ -548,7 +550,10 @@
       {
         "id": "claude-mythos-5-2",
         "input": 8,
-        "output": 40
+        "output": 40,
+        "cache": 0.2,
+        "cacheWrite": 10.0,
+        "contextWindow": 1000000
       },
       {
         "id": "claude-fable-5-2",
@@ -1828,7 +1833,9 @@
       {
         "id": "stepfun-ai/Step-5",
         "input": 1,
-        "output": 2.7
+        "output": 2.7,
+        "cache": 0.1,
+        "contextWindow": 1048576
       },
       {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",

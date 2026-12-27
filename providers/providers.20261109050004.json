@@ -35,13 +35,18 @@
       {
         "id": "gpt-6.3-astra",
         "input": 8,
-        "output": 40
+        "output": 40,
+        "cache": 0.4,
+        "cacheWrite": 10.0
       },
       {
         "id": "gpt-6.2-sol",
         "input": 2,
         "output": 10,
         "cache": 0.1,
+        "capabilities": {
+          "vision": true
+        },
         "cacheWrite": 2.5
       },
       {
@@ -49,6 +54,9 @@
         "input": 8,
         "output": 40,
         "cache": 0.4,
+        "capabilities": {
+          "vision": true
+        },
         "cacheWrite": 10
       },
       {
@@ -56,49 +64,29 @@
         "input": 4,
         "output": 16,
         "cache": 0.4,
-        "contextWindow": 32000,
-        "capabilities": {
-          "functionCalling": true
-        }
+        "contextWindow": 32000
       },
       {
         "id": "gpt-realtime-2",
         "input": 4,
         "output": 24,
         "cache": 0.4,
-        "contextWindow": 32000,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true
-        }
+        "contextWindow": 32000
       },
       {
         "id": "gpt-audio-1.5",
         "input": 2.5,
-        "output": 10,
-        "contextWindow": 128000,
-        "capabilities": {
-          "functionCalling": true
-        }
+        "output": 10
       },
       {
         "id": "gpt-audio-mini",
         "input": 0.6,
-        "output": 2.4,
-        "contextWindow": 128000,
-        "capabilities": {
-          "functionCalling": true
-        }
+        "output": 2.4
       },
       {
         "id": "gpt-audio",
         "input": 2.5,
-        "output": 10,
-        "contextWindow": 128000,
-        "capabilities": {
-          "functionCalling": true
-        }
+        "output": 10
       },
       {
         "id": "gpt-6.1-sol",
@@ -114,14 +102,7 @@
             "output": 15,
             "cache": 0.2
           }
-        ],
-        "contextWindow": 1050000,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        ]
       },
       {
         "id": "gpt-6-luna",
@@ -130,10 +111,7 @@
         "cache": 0.01,
         "contextWindow": 400000,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         },
         "cacheWrite": 0.125,
         "pricingTiers": [
@@ -153,10 +131,7 @@
         "cache": 0.2,
         "contextWindow": 400000,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         },
         "cacheWrite": 2.5,
         "pricingTiers": [
@@ -179,37 +154,20 @@
         "id": "chat-latest",
         "input": 5,
         "output": 30,
-        "cache": 0.5,
-        "contextWindow": 400000,
-        "capabilities": {
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "cache": 0.5
       },
       {
         "id": "gpt-5-pro",
         "input": 15,
         "output": 120,
         "contextWindow": 400000,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        },
         "deprecated": true
       },
       {
         "id": "gpt-5.2-pro",
         "input": 21,
         "output": 168,
-        "contextWindow": 400000,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true
-        }
+        "contextWindow": 400000
       },
       {
         "id": "gpt-5.6-cyber",
@@ -231,10 +189,7 @@
         "cacheWrite": 12.5,
         "contextWindow": 400000,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         },
         "pricingTiers": [
           {
@@ -251,36 +206,20 @@
         "input": 0.6,
         "output": 2.4,
         "cache": 0.06,
-        "contextWindow": 32000,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true
-        }
+        "contextWindow": 32000
       },
       {
         "id": "gpt-realtime-2.1",
         "input": 4,
         "output": 24,
         "cache": 0.4,
-        "contextWindow": 32000,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true
-        }
+        "contextWindow": 32000
       },
       {
         "id": "o1-pro",
         "input": 150,
         "output": 600,
         "contextWindow": 200000,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        },
         "deprecated": true
       },
       {
@@ -288,12 +227,6 @@
         "input": 20,
         "output": 80,
         "contextWindow": 200000,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        },
         "deprecated": true
       },
       {
@@ -304,10 +237,7 @@
         "cacheWrite": 0.25,
         "contextWindow": 400000,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         },
         "pricingTiers": [
           {
@@ -327,10 +257,7 @@
         "cacheWrite": 2.5,
         "contextWindow": 400000,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         },
         "pricingTiers": [
           {
@@ -346,14 +273,11 @@
         "id": "gpt-5.6-sol",
         "input": 5,
         "output": 30,
-        "cache": 0.4,
-        "cacheWrite": 5,
+        "cache": 0.5,
+        "cacheWrite": 6.25,
         "contextWindow": 400000,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         },
         "pricingTiers": [
           {
@@ -372,10 +296,7 @@
         "cache": 0.5,
         "contextWindow": 400000,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         },
         "pricingTiers": [
           {
@@ -399,13 +320,7 @@
             "input": 60,
             "output": 270
           }
-        ],
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        ]
       },
       {
         "id": "gpt-5.4",
@@ -414,10 +329,7 @@
         "cache": 0.25,
         "contextWindow": 400000,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         },
         "pricingTiers": [
           {
@@ -441,12 +353,7 @@
             "input": 60,
             "output": 270
           }
-        ],
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true
-        }
+        ]
       },
       {
         "id": "gpt-5.4-mini",
@@ -455,10 +362,7 @@
         "cache": 0.075,
         "contextWindow": 400000,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -468,10 +372,7 @@
         "cache": 0.02,
         "contextWindow": 400000,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -481,10 +382,7 @@
         "cache": 0.175,
         "contextWindow": 400000,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -494,10 +392,7 @@
         "cache": 0.175,
         "contextWindow": 400000,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -507,10 +402,7 @@
         "cache": 0.125,
         "contextWindow": 400000,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -520,10 +412,7 @@
         "cache": 0.125,
         "contextWindow": 400000,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         },
         "deprecated": true
       },
@@ -534,10 +423,7 @@
         "cache": 0.025,
         "contextWindow": 400000,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         },
         "deprecated": true
       },
@@ -548,10 +434,7 @@
         "cache": 0.005,
         "contextWindow": 400000,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         },
         "deprecated": true
       },
@@ -562,9 +445,7 @@
         "cache": 0.5,
         "contextWindow": 1047576,
         "capabilities": {
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -574,9 +455,7 @@
         "cache": 0.1,
         "contextWindow": 1047576,
         "capabilities": {
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -586,9 +465,7 @@
         "cache": 1.25,
         "contextWindow": 128000,
         "capabilities": {
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -598,9 +475,7 @@
         "cache": 0.075,
         "contextWindow": 128000,
         "capabilities": {
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -608,22 +483,14 @@
         "input": 4,
         "output": 16,
         "cache": 0.4,
-        "contextWindow": 32000,
-        "capabilities": {
-          "vision": true,
-          "functionCalling": true
-        }
+        "contextWindow": 32000
       },
       {
         "id": "gpt-realtime-mini",
         "input": 0.6,
         "output": 2.4,
         "cache": 0.06,
-        "contextWindow": 32000,
-        "capabilities": {
-          "vision": true,
-          "functionCalling": true
-        }
+        "contextWindow": 32000
       },
       {
         "id": "o3",
@@ -631,12 +498,6 @@
         "output": 8,
         "cache": 0.5,
         "contextWindow": 200000,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        },
         "deprecated": true
       },
       {
@@ -653,8 +514,7 @@
         "output": 0,
         "contextWindow": 8191,
         "capabilities": {
-          "embedding": true,
-          "vision": false
+          "embedding": true
         }
       },
       {
@@ -663,8 +523,7 @@
         "output": 0,
         "contextWindow": 8191,
         "capabilities": {
-          "embedding": true,
-          "vision": false
+          "embedding": true
         }
       },
       {
@@ -673,8 +532,7 @@
         "output": 0,
         "contextWindow": 8191,
         "capabilities": {
-          "embedding": true,
-          "vision": false
+          "embedding": true
         }
       },
       {
@@ -682,14 +540,7 @@
         "input": 1,
         "output": 5,
         "cache": 0.05,
-        "cacheWrite": 1.25,
-        "contextWindow": 1050000,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "cacheWrite": 1.25
       }
     ]
   },
@@ -699,7 +550,10 @@
       {
         "id": "claude-mythos-5-2",
         "input": 8,
-        "output": 40
+        "output": 40,
+        "cache": 0.2,
+        "cacheWrite": 10.0,
+        "contextWindow": 1000000
       },
       {
         "id": "claude-fable-5-2",
@@ -707,7 +561,11 @@
         "output": 40,
         "cache": 0.2,
         "cacheWrite": 10,
-        "contextWindow": 1000000
+        "contextWindow": 1000000,
+        "capabilities": {
+          "thinking": true,
+          "vision": true
+        }
       },
       {
         "id": "claude-sonnet-4",
@@ -742,10 +600,8 @@
         "cache": 0.01,
         "cacheWrite": 0.125,
         "capabilities": {
-          "thinking": true,
           "vision": true,
-          "functionCalling": true,
-          "json": true
+          "thinking": true
         },
         "pricingTiers": [
           {
@@ -766,9 +622,7 @@
         "cacheWrite": 2.5,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         },
         "contextWindow": 1000000
       },
@@ -781,9 +635,7 @@
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -808,9 +660,7 @@
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -822,8 +672,7 @@
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -835,8 +684,7 @@
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -861,8 +709,7 @@
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -874,8 +721,7 @@
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -887,8 +733,7 @@
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -900,8 +745,7 @@
         "contextWindow": 200000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -913,8 +757,7 @@
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -926,8 +769,7 @@
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -939,8 +781,7 @@
         "contextWindow": 200000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -951,9 +792,7 @@
         "cacheWrite": 1.25,
         "contextWindow": 200000,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -990,7 +829,11 @@
         "id": "claude-fable-5-2",
         "input": 0,
         "output": 0,
-        "contextWindow": 1000000
+        "contextWindow": 1000000,
+        "capabilities": {
+          "thinking": true,
+          "vision": true
+        }
       },
       {
         "id": "claude-haiku-5-5",
@@ -998,10 +841,8 @@
         "output": 0,
         "contextWindow": 1000000,
         "capabilities": {
-          "thinking": true,
           "vision": true,
-          "functionCalling": true,
-          "json": true
+          "thinking": true
         }
       },
       {
@@ -1011,9 +852,7 @@
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -1023,9 +862,7 @@
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -1035,9 +872,7 @@
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -1047,8 +882,7 @@
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -1058,8 +892,7 @@
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -1069,8 +902,7 @@
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -1080,8 +912,7 @@
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -1091,8 +922,7 @@
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -1102,8 +932,7 @@
         "contextWindow": 200000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -1112,9 +941,7 @@
         "output": 0,
         "contextWindow": 200000,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "json": true
+          "vision": true
         }
       }
     ]
@@ -1127,36 +954,24 @@
         "input": 0,
         "output": 0,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        },
-        "contextWindow": 1050000
+          "vision": true
+        }
       },
       {
         "id": "gpt-5.4",
         "input": 0,
         "output": 0,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        },
-        "contextWindow": 1050000
+          "vision": true
+        }
       },
       {
         "id": "gpt-5.4-mini",
         "input": 0,
         "output": 0,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        },
-        "contextWindow": 400000
+          "vision": true
+        }
       }
     ]
   },
@@ -1193,10 +1008,7 @@
       {
         "id": "gemini-omni-1.2-flash",
         "input": 1.5,
-        "output": 9,
-        "capabilities": {
-          "vision": true
-        }
+        "output": 9
       },
       {
         "id": "gemini-embedding-2",
@@ -1218,12 +1030,6 @@
         "output": 10,
         "cache": 0.1,
         "contextWindow": 1048576,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        },
         "deprecated": true
       },
       {
@@ -1237,40 +1043,19 @@
         "id": "gemini-3.8-flash",
         "input": 0.75,
         "output": 3.75,
-        "cache": 0.075,
-        "contextWindow": 1048576,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "cache": 0.075
       },
       {
         "id": "gemini-3.5-flash-lite",
         "input": 0.3,
         "output": 2.5,
-        "cache": 0.03,
-        "contextWindow": 1048576,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "cache": 0.03
       },
       {
         "id": "gemini-3.6-flash",
         "input": 0.75,
         "output": 3.75,
-        "cache": 0.075,
-        "contextWindow": 1048576,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "cache": 0.075
       },
       {
         "id": "gemini-3.5-flash",
@@ -1293,39 +1078,20 @@
             "output": 18,
             "cache": 0.4
           }
-        ],
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        ]
       },
       {
         "id": "gemini-3.1-flash-lite",
         "input": 0.25,
         "output": 1.5,
-        "cache": 0.025,
-        "contextWindow": 1048576,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "cache": 0.025
       },
       {
         "id": "gemini-3-flash-preview",
         "input": 0.5,
         "output": 3,
         "cache": 0.05,
-        "contextWindow": 2000000,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 2000000
       },
       {
         "id": "gemini-2.5-pro",
@@ -1357,13 +1123,7 @@
         "input": 0.1,
         "output": 0.4,
         "cache": 0.01,
-        "contextWindow": 2000000,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 2000000
       },
       {
         "id": "gemini-3-pro-preview",
@@ -1426,24 +1186,14 @@
         "input": 0.7,
         "output": 2.1,
         "cache": 0.07,
-        "contextWindow": 1000000,
-        "capabilities": {
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1000000
       },
       {
         "id": "zai-glm-5-3-flash",
         "input": 0.15,
         "output": 0.5,
         "cache": 0.03,
-        "contextWindow": 1000000,
-        "capabilities": {
-          "thinking": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1000000
       },
       {
         "id": "codestral-embed",
@@ -1457,13 +1207,7 @@
         "id": "zai-glm-5-3",
         "input": 1.4,
         "output": 4.4,
-        "cache": 0.14,
-        "contextWindow": 1000000,
-        "capabilities": {
-          "thinking": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "cache": 0.14
       },
       {
         "id": "mistral-embed",
@@ -1476,32 +1220,17 @@
       {
         "id": "ministral-14b-latest",
         "input": 0.2,
-        "output": 0.2,
-        "capabilities": {
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "output": 0.2
       },
       {
         "id": "ministral-8b-latest",
         "input": 0.15,
-        "output": 0.15,
-        "capabilities": {
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "output": 0.15
       },
       {
         "id": "ministral-3b-latest",
         "input": 0.1,
-        "output": 0.1,
-        "capabilities": {
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "output": 0.1
       },
       {
         "id": "zai-glm-5-2",
@@ -1543,12 +1272,7 @@
       {
         "id": "mistral-small-latest",
         "input": 0.15,
-        "output": 0.6,
-        "capabilities": {
-          "thinking": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "output": 0.6
       },
       {
         "id": "magistral-medium-latest",
@@ -1560,10 +1284,6 @@
         "id": "codestral-latest",
         "input": 0.3,
         "output": 0.9,
-        "capabilities": {
-          "functionCalling": true,
-          "json": true
-        },
         "deprecated": true
       },
       {
@@ -1623,23 +1343,18 @@
       {
         "id": "aya-expanse-8b",
         "input": 0.5,
-        "output": 1.5,
-        "contextWindow": 8000
+        "output": 1.5
       },
       {
         "id": "aya-expanse-32b",
         "input": 0.5,
-        "output": 1.5,
-        "contextWindow": 128000
+        "output": 1.5
       },
       {
         "id": "command-r-plus-08-2024",
         "input": 2.5,
         "output": 10,
-        "contextWindow": 128000,
-        "capabilities": {
-          "functionCalling": true
-        }
+        "contextWindow": 128000
       },
       {
         "id": "command-r7b-12-2024",
@@ -1723,13 +1438,7 @@
             "cache": 1
           }
         ],
-        "contextWindow": 500000,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 500000
       },
       {
         "id": "grok-4.20-multi-agent-0309",
@@ -1745,13 +1454,7 @@
             "cache": 0.4
           }
         ],
-        "contextWindow": 1000000,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1000000
       },
       {
         "id": "grok-4.20-0309-non-reasoning",
@@ -1767,13 +1470,7 @@
             "cache": 0.4
           }
         ],
-        "contextWindow": 1000000,
-        "capabilities": {
-          "thinking": false,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1000000
       },
       {
         "id": "grok-4.20-0309-reasoning",
@@ -1789,13 +1486,7 @@
             "cache": 0.4
           }
         ],
-        "contextWindow": 1000000,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1000000
       },
       {
         "id": "grok-4.6",
@@ -1811,13 +1502,7 @@
             "cache": 1
           }
         ],
-        "contextWindow": 500000,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 500000
       },
       {
         "id": "grok-4.5",
@@ -1833,13 +1518,7 @@
             "output": 12,
             "cache": 0.6
           }
-        ],
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        ]
       },
       {
         "id": "grok-4.3",
@@ -1855,13 +1534,7 @@
             "output": 5,
             "cache": 0.4
           }
-        ],
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        ]
       },
       {
         "id": "grok-build-0.1",
@@ -1877,13 +1550,7 @@
             "output": 4,
             "cache": 0.4
           }
-        ],
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        ]
       },
       {
         "id": "grok-4.1-fast",
@@ -1925,94 +1592,61 @@
         "id": "llama3.3",
         "input": 0,
         "output": 0,
-        "contextWindow": 128000,
-        "capabilities": {
-          "functionCalling": true
-        }
+        "contextWindow": 128000
       },
       {
         "id": "qwen3",
         "input": 0,
         "output": 0,
-        "contextWindow": 128000,
-        "capabilities": {
-          "thinking": true,
-          "functionCalling": true
-        }
+        "contextWindow": 128000
       },
       {
         "id": "llama3.2",
         "input": 0,
         "output": 0,
-        "contextWindow": 128000,
-        "capabilities": {
-          "functionCalling": true
-        }
+        "contextWindow": 128000
       },
       {
         "id": "llama3.1",
         "input": 0,
         "output": 0,
-        "contextWindow": 128000,
-        "capabilities": {
-          "functionCalling": true
-        }
+        "contextWindow": 128000
       },
       {
         "id": "mistral",
         "input": 0,
         "output": 0,
-        "contextWindow": 128000,
-        "capabilities": {
-          "functionCalling": true
-        }
+        "contextWindow": 128000
       },
       {
         "id": "mixtral",
         "input": 0,
         "output": 0,
-        "contextWindow": 32000,
-        "capabilities": {
-          "vision": false,
-          "functionCalling": true
-        }
+        "contextWindow": 32000
       },
       {
         "id": "gemma2",
         "input": 0,
         "output": 0,
-        "contextWindow": 8192,
-        "capabilities": {
-          "vision": false
-        }
+        "contextWindow": 8192
       },
       {
         "id": "qwen2.5",
         "input": 0,
         "output": 0,
-        "contextWindow": 128000,
-        "capabilities": {
-          "functionCalling": true
-        }
+        "contextWindow": 128000
       },
       {
         "id": "deepseek-r1",
         "input": 0,
         "output": 0,
-        "contextWindow": 128000,
-        "capabilities": {
-          "thinking": true,
-          "functionCalling": true
-        }
+        "contextWindow": 128000
       },
       {
         "id": "phi4",
         "input": 0,
         "output": 0,
-        "contextWindow": 16384,
-        "capabilities": {
-          "vision": false
-        }
+        "contextWindow": 16384
       },
       {
         "id": "nomic-embed-text",
@@ -2050,74 +1684,11 @@
         "id": "deepseek-flash",
         "input": 0.3,
         "output": 1.2,
-        "cache": 0.006,
+        "cache": 0.003,
         "contextWindow": 1000000,
         "capabilities": {
-          "thinking": true
-        },
-        "pricingSchedule": [
-          {
-            "label": "off-peak",
-            "days": [
-              "mon",
-              "tue",
-              "wed",
-              "thu",
-              "fri"
-            ],
-            "from": "00:00",
-            "to": "01:00",
-            "timezone": "UTC",
-            "inputPerMillion": 0.15,
-            "outputPerMillion": 0.6,
-            "cachePerMillion": 0.003
-          },
-          {
-            "label": "off-peak",
-            "days": [
-              "mon",
-              "tue",
-              "wed",
-              "thu",
-              "fri"
-            ],
-            "from": "04:00",
-            "to": "06:00",
-            "timezone": "UTC",
-            "inputPerMillion": 0.15,
-            "outputPerMillion": 0.6,
-            "cachePerMillion": 0.003
-          },
-          {
-            "label": "off-peak",
-            "days": [
-              "mon",
-              "tue",
-              "wed",
-              "thu",
-              "fri"
-            ],
-            "from": "10:00",
-            "to": "24:00",
-            "timezone": "UTC",
-            "inputPerMillion": 0.15,
-            "outputPerMillion": 0.6,
-            "cachePerMillion": 0.003
-          },
-          {
-            "label": "off-peak",
-            "days": [
-              "sat",
-              "sun"
-            ],
-            "from": "00:00",
-            "to": "24:00",
-            "timezone": "UTC",
-            "inputPerMillion": 0.15,
-            "outputPerMillion": 0.6,
-            "cachePerMillion": 0.003
-          }
-        ]
+          "vision": true
+        }
       },
       {
         "id": "deepseek-v4-flash-vision-exp",
@@ -2142,74 +1713,8 @@
         "id": "deepseek-v4-pro",
         "input": 1.32,
         "output": 3.96,
-        "cache": 0.044,
-        "contextWindow": 1000000,
-        "capabilities": {
-          "thinking": true
-        },
-        "pricingSchedule": [
-          {
-            "label": "off-peak",
-            "days": [
-              "mon",
-              "tue",
-              "wed",
-              "thu",
-              "fri"
-            ],
-            "from": "00:00",
-            "to": "01:00",
-            "timezone": "UTC",
-            "inputPerMillion": 0.66,
-            "outputPerMillion": 1.98,
-            "cachePerMillion": 0.022
-          },
-          {
-            "label": "off-peak",
-            "days": [
-              "mon",
-              "tue",
-              "wed",
-              "thu",
-              "fri"
-            ],
-            "from": "04:00",
-            "to": "06:00",
-            "timezone": "UTC",
-            "inputPerMillion": 0.66,
-            "outputPerMillion": 1.98,
-            "cachePerMillion": 0.022
-          },
-          {
-            "label": "off-peak",
-            "days": [
-              "mon",
-              "tue",
-              "wed",
-              "thu",
-              "fri"
-            ],
-            "from": "10:00",
-            "to": "24:00",
-            "timezone": "UTC",
-            "inputPerMillion": 0.66,
-            "outputPerMillion": 1.98,
-            "cachePerMillion": 0.022
-          },
-          {
-            "label": "off-peak",
-            "days": [
-              "sat",
-              "sun"
-            ],
-            "from": "00:00",
-            "to": "24:00",
-            "timezone": "UTC",
-            "inputPerMillion": 0.66,
-            "outputPerMillion": 1.98,
-            "cachePerMillion": 0.022
-          }
-        ]
+        "cache": 0.022,
+        "contextWindow": 1000000
       },
       {
         "id": "deepseek-chat",
@@ -2241,13 +1746,7 @@
         "id": "qwen/qwen3.8-27b",
         "input": 0.8,
         "output": 4,
-        "contextWindow": 131042,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 131042
       },
       {
         "id": "qwen/qwen3.6-27b",
@@ -2261,25 +1760,14 @@
         "input": 0.33,
         "output": 0.71,
         "cache": 0.075,
-        "contextWindow": 128000,
-        "capabilities": {
-          "thinking": true,
-          "vision": false,
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 128000
       },
       {
         "id": "openai/gpt-oss-20b",
         "input": 0.17,
         "output": 0.36,
         "cache": 0.0375,
-        "contextWindow": 128000,
-        "capabilities": {
-          "thinking": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 128000
       },
       {
         "id": "moonshotai/kimi-k2-instruct-0905",
@@ -2345,7 +1833,9 @@
       {
         "id": "stepfun-ai/Step-5",
         "input": 1,
-        "output": 2.7
+        "output": 2.7,
+        "cache": 0.1,
+        "contextWindow": 1048576
       },
       {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -2356,11 +1846,7 @@
         "id": "gpt-oss-120b",
         "input": 0.15,
         "output": 0.6,
-        "contextWindow": 131072,
-        "capabilities": {
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 131072
       },
       {
         "id": "Qwen/Qwen3-235B-A22B-fp8-tput",
@@ -2401,197 +1887,121 @@
         "input": 0.15,
         "output": 0.6,
         "cache": 0.015,
-        "contextWindow": 1048576,
-        "capabilities": {
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1048576
       },
       {
         "id": "Qwen/Qwen3.5-9B",
         "input": 0.17,
         "output": 0.25,
-        "contextWindow": 262144,
-        "capabilities": {
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 262144
       },
       {
         "id": "Qwen/Qwen3.6-Plus",
         "input": 0.5,
         "output": 3,
-        "contextWindow": 1000000,
-        "capabilities": {
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1000000
       },
       {
         "id": "Qwen/Qwen3.7-Max",
         "input": 2.5,
         "output": 7.5,
-        "cache": 0.5,
-        "capabilities": {
-          "functionCalling": true,
-          "json": true
-        }
+        "cache": 0.5
       },
       {
         "id": "Qwen/Qwen3.7-Plus",
         "input": 0.32,
         "output": 1.28,
-        "contextWindow": 1000000,
-        "capabilities": {
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1000000
       },
       {
         "id": "Qwen/Qwen3.8-Flash",
         "input": 0.15,
         "output": 0.47,
-        "contextWindow": 1000000,
-        "capabilities": {
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1000000
       },
       {
         "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
         "input": 1.32,
         "output": 3.96,
         "cache": 0.13,
-        "contextWindow": 1048576,
-        "capabilities": {
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1048576
       },
       {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash",
         "input": 0.3,
         "output": 1.2,
         "cache": 0.006,
-        "contextWindow": 1000000,
-        "capabilities": {
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1000000
       },
       {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
         "input": 0.3,
         "output": 1.2,
         "cache": 0.006,
-        "contextWindow": 1000000,
-        "capabilities": {
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1000000
       },
       {
         "id": "meta-models/Muse-Glimmer-30B",
         "input": 0.35,
         "output": 1.5,
         "cache": 0.04,
-        "contextWindow": 131072,
-        "capabilities": {
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 131072
       },
       {
         "id": "meta-models/Muse-Spark-Open-816B-A42B",
         "input": 1.25,
         "output": 4.25,
         "cache": 0.15,
-        "contextWindow": 1048576,
-        "capabilities": {
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1048576
       },
       {
         "id": "moonshotai/Kimi-K3",
         "input": 3,
         "output": 15,
         "cache": 0.3,
-        "contextWindow": 1048576,
-        "capabilities": {
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1048576
       },
       {
         "id": "moonshotai/Kimi-K3.1-Pro",
         "input": 2,
         "output": 10,
         "cache": 0.2,
-        "contextWindow": 1048576,
-        "capabilities": {
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1048576
       },
       {
         "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
         "input": 0.15,
         "output": 0.5,
         "cache": 0.02,
-        "contextWindow": 262144,
-        "capabilities": {
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 262144
       },
       {
         "id": "reflection/Beam-1.0-501B-A23B",
         "input": 0.4,
         "output": 1.2,
         "cache": 0.04,
-        "contextWindow": 1048576,
-        "capabilities": {
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1048576
       },
       {
         "id": "zai-org/GLM-5.2",
         "input": 1.4,
         "output": 4.4,
         "cache": 0.26,
-        "contextWindow": 1048575,
-        "capabilities": {
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1048575
       },
       {
         "id": "zai-org/GLM-5.3",
         "input": 1.26,
         "output": 3.96,
         "cache": 0.26,
-        "contextWindow": 1048575,
-        "capabilities": {
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1048575
       },
       {
         "id": "zai-org/GLM-5.3-Flash",
         "input": 0.15,
         "output": 0.5,
         "cache": 0.03,
-        "contextWindow": 1048575,
-        "capabilities": {
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1048575
       },
       {
         "id": "ricursive-ai/Ripple-65B-Preview",
@@ -2677,7 +2087,6 @@
         "input": 1.74,
         "output": 3.48,
         "cache": 0.145,
-        "contextWindow": 1040000,
         "deprecated": true
       },
       {
@@ -2685,22 +2094,19 @@
         "input": 0.95,
         "output": 4,
         "cache": 0.16,
-        "contextWindow": 262000,
         "deprecated": true
       },
       {
         "id": "accounts/fireworks/models/gpt-oss-120b",
         "input": 0.15,
         "output": 0.6,
-        "cache": 0.015,
-        "contextWindow": 131000
+        "cache": 0.015
       },
       {
         "id": "accounts/fireworks/models/gpt-oss-20b",
         "input": 0.07,
         "output": 0.3,
         "cache": 0.007,
-        "contextWindow": 131000,
         "deprecated": true
       }
     ]
@@ -2712,12 +2118,7 @@
         "id": "gpt-oss-120b",
         "input": 0.35,
         "output": 0.75,
-        "contextWindow": 131000,
-        "capabilities": {
-          "thinking": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 131000
       }
     ]
   },
@@ -2735,9 +2136,7 @@
         "cache": 2.5,
         "contextWindow": 128000,
         "capabilities": {
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -2746,9 +2145,7 @@
         "output": 0.66,
         "contextWindow": 128000,
         "capabilities": {
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -2774,8 +2171,7 @@
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -2786,10 +2182,7 @@
         "cacheWrite": 0.125,
         "contextWindow": 1000000,
         "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         },
         "pricingTiers": [
           {
@@ -2810,9 +2203,7 @@
         "contextWindow": 1000000,
         "capabilities": {
           "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
+          "vision": true
         }
       },
       {
@@ -2821,13 +2212,7 @@
         "output": 10,
         "cache": 0.1,
         "cacheWrite": 2.5,
-        "contextWindow": 1000000,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "contextWindow": 1000000
       },
       {
         "id": "anthropic.claude-3-5-sonnet-20241022-v2:0",
@@ -2860,65 +2245,31 @@
         "id": "google/gemini-4-argon-preview",
         "input": 2,
         "output": 10,
-        "cache": 0.1,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "cache": 0.1
       },
       {
         "id": "google/gemini-3.8-flash",
         "input": 0.75,
         "output": 3.75,
-        "cache": 0.075,
-        "contextWindow": 1048576,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "cache": 0.075
       },
       {
         "id": "google/gemini-3.1-flash-lite",
         "input": 0.25,
         "output": 1.5,
-        "cache": 0.025,
-        "contextWindow": 1048576,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "cache": 0.025
       },
       {
         "id": "google/gemini-3.5-flash-lite",
         "input": 0.3,
         "output": 2.5,
-        "cache": 0.03,
-        "contextWindow": 1048576,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "cache": 0.03
       },
       {
         "id": "google/gemini-3.5-flash",
         "input": 1.5,
         "output": 9,
-        "cache": 0.15,
-        "contextWindow": 1048576,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "cache": 0.15
       },
       {
         "id": "google/gemini-3.1-pro-preview",
@@ -2933,40 +2284,19 @@
             "output": 18,
             "cache": 0.4
           }
-        ],
-        "contextWindow": 1048576,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        ]
       },
       {
         "id": "google/gemini-2.5-flash-lite",
         "input": 0.1,
         "output": 0.4,
-        "cache": 0.01,
-        "contextWindow": 1048576,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "cache": 0.01
       },
       {
         "id": "google/gemini-2.5-flash",
         "input": 0.3,
         "output": 2.5,
-        "cache": 0.03,
-        "contextWindow": 1048576,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        "cache": 0.03
       },
       {
         "id": "google/gemini-2.5-pro",
@@ -2981,14 +2311,7 @@
             "output": 15,
             "cache": 0.25
           }
-        ],
-        "contextWindow": 1048576,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true,
-          "json": true
-        }
+        ]
       },
       {
         "id": "google/gemini-2.0-flash-001",
@@ -3009,272 +2332,6 @@
         "input": 0.72,
         "output": 0.72,
         "contextWindow": 128000
-      }
-    ]
-  },
-  "ollama-cloud": {
-    "endpoint": "https://ollama.com/v1",
-    "models": [
-      {
-        "id": "beam",
-        "input": 0.125,
-        "output": 0.4,
-        "capabilities": {
-          "thinking": true,
-          "functionCalling": true
-        },
-        "contextWindow": 1000000
-      },
-      {
-        "id": "deepseek-v4-pro:0813",
-        "capabilities": {
-          "thinking": true,
-          "functionCalling": true
-        },
-        "contextWindow": 1000000,
-        "input": 1.32,
-        "output": 3.96,
-        "cache": 0.044
-      },
-      {
-        "id": "deepseek-v4.1-flash",
-        "input": 0.3,
-        "output": 1.2,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true
-        },
-        "contextWindow": 1000000,
-        "cache": 0.006
-      },
-      {
-        "id": "deepseek-v4.1-flash:1017",
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true
-        },
-        "contextWindow": 1000000,
-        "input": 0.3,
-        "output": 1.2,
-        "cache": 0.006
-      },
-      {
-        "id": "gemma4:31b",
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true
-        },
-        "contextWindow": 256000,
-        "input": 0.14,
-        "output": 0.4,
-        "cache": 0.05
-      },
-      {
-        "id": "glm-5.2",
-        "input": 1.4,
-        "output": 4.4,
-        "capabilities": {
-          "thinking": true,
-          "functionCalling": true
-        },
-        "contextWindow": 1000000
-      },
-      {
-        "id": "glm-5.3",
-        "input": 1.4,
-        "output": 4.4,
-        "capabilities": {
-          "thinking": true,
-          "functionCalling": true
-        },
-        "contextWindow": 1000000
-      },
-      {
-        "id": "glm-5.3-flash",
-        "input": 0.15,
-        "output": 0.5,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true
-        },
-        "contextWindow": 1000000
-      },
-      {
-        "id": "gpt-oss:120b",
-        "input": 0.15,
-        "output": 0.6,
-        "capabilities": {
-          "thinking": true,
-          "functionCalling": true
-        },
-        "contextWindow": 128000
-      },
-      {
-        "id": "gpt-oss:20b",
-        "input": 0.07,
-        "output": 0.3,
-        "capabilities": {
-          "thinking": true,
-          "functionCalling": true
-        },
-        "contextWindow": 128000
-      },
-      {
-        "id": "kimi-k2.6",
-        "input": 0.95,
-        "output": 4,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true
-        },
-        "contextWindow": 256000
-      },
-      {
-        "id": "kimi-k2.7-code",
-        "input": 0.95,
-        "output": 4,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true
-        },
-        "contextWindow": 256000
-      },
-      {
-        "id": "kimi-k3",
-        "input": 3,
-        "output": 15,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true
-        },
-        "contextWindow": 1000000
-      },
-      {
-        "id": "kimi-k3.1-pro",
-        "input": 2,
-        "output": 10,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true
-        },
-        "contextWindow": 1000000
-      },
-      {
-        "id": "mimo-v2.6-flash",
-        "input": 0.14,
-        "output": 0.28,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true
-        },
-        "contextWindow": 1000000
-      },
-      {
-        "id": "mimo-v2.6-pro",
-        "input": 0.435,
-        "output": 0.87,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true
-        },
-        "contextWindow": 1000000
-      },
-      {
-        "id": "minimax-m2.7",
-        "capabilities": {
-          "thinking": true,
-          "functionCalling": true
-        },
-        "deprecated": true
-      },
-      {
-        "id": "minimax-m3",
-        "input": 0.6,
-        "output": 2.4,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true
-        },
-        "contextWindow": 500000
-      },
-      {
-        "id": "minimax-m3.1-flash",
-        "input": 0.15,
-        "output": 0.6,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true
-        },
-        "contextWindow": 976000
-      },
-      {
-        "id": "mistral-large-3:675b",
-        "capabilities": {
-          "vision": true,
-          "functionCalling": true
-        },
-        "deprecated": true
-      },
-      {
-        "id": "mistral-large-4",
-        "input": 0.7,
-        "output": 2.1,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true
-        },
-        "contextWindow": 1000000
-      },
-      {
-        "id": "muse-spark-open",
-        "input": 1.25,
-        "output": 4.25,
-        "capabilities": {
-          "thinking": true,
-          "vision": true,
-          "functionCalling": true
-        },
-        "contextWindow": 1000000
-      },
-      {
-        "id": "nemotron-3-nano:30b",
-        "capabilities": {
-          "thinking": true,
-          "functionCalling": true
-        }
-      },
-      {
-        "id": "nemotron-3-super",
-        "input": 0.015,
-        "output": 0.6,
-        "capabilities": {
-          "thinking": true,
-          "functionCalling": true
-        },
-        "contextWindow": 256000
-      },
-      {
-        "id": "nemotron-3-ultra",
-        "input": 0.1,
-        "output": 3,
-        "capabilities": {
-          "thinking": true,
-          "functionCalling": true
-        },
-        "contextWindow": 256000
       }
     ]
   },
@@ -3338,7 +2395,7 @@
       {
         "id": "ByteDance/Seed-2.0-code",
         "input": 0.5,
-        "output": 3,
+        "output": 3.0,
         "cache": 0.1,
         "contextWindow": 256000,
         "capabilities": {
@@ -3349,7 +2406,7 @@
       {
         "id": "ByteDance/Seed-2.0-pro",
         "input": 0.5,
-        "output": 3,
+        "output": 3.0,
         "cache": 0.1,
         "contextWindow": 256000,
         "capabilities": {
@@ -3413,7 +2470,7 @@
       {
         "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo",
         "input": 0.3,
-        "output": 1,
+        "output": 1.0,
         "cache": 0.1,
         "contextWindow": 262144
       },
@@ -3487,7 +2544,7 @@
       {
         "id": "Qwen/Qwen3.5-35B-A3B",
         "input": 0.14,
-        "output": 1,
+        "output": 1.0,
         "cache": 0.05,
         "contextWindow": 262144,
         "capabilities": {
@@ -3498,7 +2555,7 @@
       {
         "id": "Qwen/Qwen3.5-397B-A17B",
         "input": 0.45,
-        "output": 3,
+        "output": 3.0,
         "cache": 0.22,
         "contextWindow": 262144,
         "capabilities": {
@@ -3579,6 +2636,17 @@
         }
       },
       {
+        "id": "Qwen/Qwen4-35B-A3B",
+        "input": 0.06,
+        "output": 0.36,
+        "cache": 0.003,
+        "contextWindow": 1048576,
+        "capabilities": {
+          "vision": true,
+          "thinking": true
+        }
+      },
+      {
         "id": "Qwen/Qwen4-Max",
         "input": 1.413,
         "output": 4.24,
@@ -3591,26 +2659,14 @@
       },
       {
         "id": "RadixArk/DaisyRose-27B",
-        "input": 0.15,
-        "output": 1.875,
-        "cache": 0.0375,
+        "input": 0.2,
+        "output": 2.5,
+        "cache": 0.05,
         "contextWindow": 262144,
         "capabilities": {
           "vision": true,
           "thinking": true
         }
-      },
-      {
-        "id": "Sao10K/L3-8B-Lunaris-v1-Turbo",
-        "input": 0.04,
-        "output": 0.05,
-        "contextWindow": 8192
-      },
-      {
-        "id": "Sao10K/L3.1-70B-Euryale-v2.2",
-        "input": 0.85,
-        "output": 0.85,
-        "contextWindow": 131072
       },
       {
         "id": "XiaomiMiMo/MiMo-V2.6-Flash",
@@ -3636,8 +2692,8 @@
       },
       {
         "id": "anthropic/claude-fable-5",
-        "input": 10,
-        "output": 50,
+        "input": 10.0,
+        "output": 50.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -3646,8 +2702,8 @@
       },
       {
         "id": "anthropic/claude-haiku-4-5",
-        "input": 1,
-        "output": 5,
+        "input": 1.0,
+        "output": 5.0,
         "contextWindow": 200000,
         "capabilities": {
           "vision": true,
@@ -3656,8 +2712,8 @@
       },
       {
         "id": "anthropic/claude-opus-4-7",
-        "input": 5,
-        "output": 25,
+        "input": 5.0,
+        "output": 25.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -3666,8 +2722,8 @@
       },
       {
         "id": "anthropic/claude-opus-4-8",
-        "input": 5,
-        "output": 25,
+        "input": 5.0,
+        "output": 25.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -3676,8 +2732,8 @@
       },
       {
         "id": "anthropic/claude-opus-5",
-        "input": 5,
-        "output": 25,
+        "input": 5.0,
+        "output": 25.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -3686,8 +2742,8 @@
       },
       {
         "id": "anthropic/claude-opus-5-5",
-        "input": 4,
-        "output": 20,
+        "input": 4.0,
+        "output": 20.0,
         "cache": 0.2,
         "contextWindow": 1000000,
         "capabilities": {
@@ -3697,8 +2753,8 @@
       },
       {
         "id": "anthropic/claude-sonnet-4-6",
-        "input": 3,
-        "output": 15,
+        "input": 3.0,
+        "output": 15.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -3707,8 +2763,8 @@
       },
       {
         "id": "anthropic/claude-sonnet-5",
-        "input": 3,
-        "output": 15,
+        "input": 3.0,
+        "output": 15.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -3717,8 +2773,8 @@
       },
       {
         "id": "anthropic/claude-sonnet-5-5",
-        "input": 2,
-        "output": 10,
+        "input": 2.0,
+        "output": 10.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -3832,6 +2888,17 @@
         }
       },
       {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "input": 0.098,
+        "output": 0.294,
+        "cache": 0.00294,
+        "contextWindow": 1048576,
+        "capabilities": {
+          "vision": true,
+          "thinking": true
+        }
+      },
+      {
         "id": "google/gemini-2.5-flash",
         "input": 0.3,
         "output": 2.5,
@@ -3844,7 +2911,7 @@
       {
         "id": "google/gemini-2.5-pro",
         "input": 1.25,
-        "output": 10,
+        "output": 10.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -3863,8 +2930,8 @@
       },
       {
         "id": "google/gemini-3.1-pro",
-        "input": 2,
-        "output": 12,
+        "input": 2.0,
+        "output": 12.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -3874,7 +2941,7 @@
       {
         "id": "google/gemini-3.5-flash",
         "input": 1.5,
-        "output": 9,
+        "output": 9.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -3960,21 +3027,22 @@
         }
       },
       {
-        "id": "inclusionAI/Ling-3.0-flash",
-        "input": 0.06,
-        "output": 0.18,
-        "cache": 0.012,
-        "contextWindow": 131072,
+        "id": "inclusionAI/Ling-3.2-flash",
+        "input": 0.3,
+        "output": 0.9,
+        "cache": 0.06,
+        "contextWindow": 262144,
         "capabilities": {
+          "vision": true,
           "thinking": true
         }
       },
       {
-        "id": "inclusionAI/Ling-3.0-flash-VL",
-        "input": 0.06,
-        "output": 0.18,
-        "cache": 0.012,
-        "contextWindow": 131072,
+        "id": "inclusionAI/Ling-3.3-flash",
+        "input": 0.3,
+        "output": 0.9,
+        "cache": 0.06,
+        "contextWindow": 262144,
         "capabilities": {
           "vision": true,
           "thinking": true
@@ -3982,9 +3050,9 @@
       },
       {
         "id": "inclusionAI/LingSante-3.1-air-VL",
-        "input": 0.06,
-        "output": 0.18,
-        "cache": 0.012,
+        "input": 0.12,
+        "output": 0.36,
+        "cache": 0.024,
         "contextWindow": 131072,
         "capabilities": {
           "vision": true,
@@ -4058,6 +3126,17 @@
         "contextWindow": 131072
       },
       {
+        "id": "meta-models/Muse-Glimmer-1.5-30B",
+        "input": 0.3,
+        "output": 1.2,
+        "cache": 0.04,
+        "contextWindow": 1048576,
+        "capabilities": {
+          "vision": true,
+          "thinking": true
+        }
+      },
+      {
         "id": "meta-models/Muse-Glimmer-30B",
         "input": 0.3,
         "output": 1.2,
@@ -4067,12 +3146,6 @@
           "vision": true,
           "thinking": true
         }
-      },
-      {
-        "id": "microsoft/phi-4",
-        "input": 0.07,
-        "output": 0.14,
-        "contextWindow": 16384
       },
       {
         "id": "mistralai/Mistral-Nemo-Instruct-2407",
@@ -4301,6 +3374,17 @@
         }
       },
       {
+        "id": "tencent/Hy4.1-flash",
+        "input": 0.056,
+        "output": 0.2248,
+        "cache": 0.0024,
+        "contextWindow": 1048576,
+        "capabilities": {
+          "vision": true,
+          "thinking": true
+        }
+      },
+      {
         "id": "thenlper/gte-base",
         "input": 0.005,
         "output": 0,
@@ -4331,21 +3415,10 @@
       },
       {
         "id": "thinkingmachines/Inkling-2-Small",
-        "input": 0.285,
-        "output": 0.95,
-        "cache": 0.0285,
+        "input": 0.3,
+        "output": 1.0,
+        "cache": 0.03,
         "contextWindow": 1048576,
-        "capabilities": {
-          "vision": true,
-          "thinking": true
-        }
-      },
-      {
-        "id": "thinkingmachines/Inkling-Small",
-        "input": 0.45,
-        "output": 1.2,
-        "cache": 0.1,
-        "contextWindow": 524288,
         "capabilities": {
           "vision": true,
           "thinking": true
@@ -4354,7 +3427,7 @@
       {
         "id": "zai-org/GLM-4.6",
         "input": 0.5,
-        "output": 2,
+        "output": 2.0,
         "cache": 0.1,
         "contextWindow": 202752,
         "capabilities": {
@@ -4393,10 +3466,21 @@
       },
       {
         "id": "zai-org/GLM-5.3-Flash",
-        "input": 0.09,
-        "output": 0.3,
-        "cache": 0.018,
+        "input": 0.15,
+        "output": 0.5,
+        "cache": 0.03,
         "contextWindow": 1048576,
+        "capabilities": {
+          "vision": true,
+          "thinking": true
+        }
+      },
+      {
+        "id": "zai-org/GLM-5.4",
+        "input": 1.19,
+        "output": 3.74,
+        "cache": 0.221,
+        "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
           "thinking": true

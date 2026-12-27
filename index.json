@@ -1,32 +1,41 @@
 {
   "schemaVersion": 1,
-  "default": "stable",
   "channels": {
-    "stable": "providers/providers.20261127050002.json",
-    "latest": "providers/providers.20261127050002.json",
-    "next": "providers/providers.20261109050004.json"
+    "stable": "providers/providers.20261109050004.json",
+    "latest": "providers/providers.20261109050004.json",
+    "next": "providers/providers.20261227050014.json"
   },
   "versions": {
-    ">=0.3.0": "providers/providers.20261127050002.json"
+    ">=0.6.1": "providers/providers.20261109050004.json",
+    ">=0.3.0 <0.6.1-0": "providers/providers.20261127050002.json"
   },
   "providers": {
     "providers/providers.20261109050004.json": {
       "createdAt": "2026-11-09T05:00:03Z",
-      "updatedAt": "2026-12-27T05:00:31Z",
+      "updatedAt": "2026-12-27T05:00:13Z",
       "checksum": {
-        "sha256": "67c69f54e5e0ec506dc73411545f2d45dc47ed2fd16131e0390718324209dcf5"
+        "sha256": "0e2550e061322339a440571fbdb5dc68f8c46f630d3d06c793ea59c13a150633"
       },
-      "range": ">=0.6.1-0",
-      "forVersion": "0.6.1"
+      "range": ">=0.6.1",
+      "tags": "v0.6.1..v0.6.1"
     },
     "providers/providers.20261127050002.json": {
       "createdAt": "2026-11-27T05:00:01Z",
-      "updatedAt": "2026-12-21T05:14:19Z",
+      "updatedAt": "2026-12-27T05:00:13Z",
       "checksum": {
-        "sha256": "fd21763d54f172f4661e9ba7104384a77db0085b0600bc72fbced9a659267a96"
+        "sha256": "84f4527d18e2e8d10f94981dc0dbeb4f4335f6a1718312f798d837e425ee5731"
       },
-      "range": ">=0.3.0",
+      "range": ">=0.3.0 <0.6.1-0",
       "tags": "v0.3.0..v0.6.0"
+    },
+    "providers/providers.20261227050014.json": {
+      "createdAt": "2026-12-27T05:00:13Z",
+      "updatedAt": "2026-12-27T05:00:13Z",
+      "checksum": {
+        "sha256": "bc35500d8ed732c4a672e74c8d1f3f4cb3dbd956b0d509226d73d0ced084a91d"
+      },
+      "range": ">=0.6.2-0",
+      "forVersion": "0.6.2"
     }
   }
 }
