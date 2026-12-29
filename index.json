@@ -12,27 +12,27 @@
   "providers": {
     "providers/providers.20261109050004.json": {
       "createdAt": "2026-11-09T05:00:03Z",
-      "updatedAt": "2026-12-28T05:16:01Z",
+      "updatedAt": "2026-12-29T05:00:12Z",
       "checksum": {
-        "sha256": "553e03f74dc2fccc1d39b335a054f37b86763ad81b573603e326ef9337ac6d40"
+        "sha256": "cf3c96eef32897aebc44ad8f486a1ffbc7594cc2933a224dd97459b2507af2d5"
       },
       "range": ">=0.6.1",
       "tags": "v0.6.1..v0.6.1"
     },
     "providers/providers.20261127050002.json": {
       "createdAt": "2026-11-27T05:00:01Z",
-      "updatedAt": "2026-12-27T05:00:13Z",
+      "updatedAt": "2026-12-29T05:00:12Z",
       "checksum": {
-        "sha256": "84f4527d18e2e8d10f94981dc0dbeb4f4335f6a1718312f798d837e425ee5731"
+        "sha256": "06c2b7e19f8d925771bb31613e7da474f4638fd0a78fa1ee70c3bda859177dc4"
       },
       "range": ">=0.3.0 <0.6.1-0",
       "tags": "v0.3.0..v0.6.0"
     },
     "providers/providers.20261227050014.json": {
       "createdAt": "2026-12-27T05:00:13Z",
-      "updatedAt": "2026-12-28T05:16:01Z",
+      "updatedAt": "2026-12-29T05:00:12Z",
       "checksum": {
-        "sha256": "b1b4361cff73ed42e7f03bf15b7a0039107a8a28acdd791ad1e97ee3066e4302"
+        "sha256": "f87eafac5527e57dfdfe39f929807fdfc52435e7a95a1ea02052cee451a4ac92"
       },
       "range": ">=0.6.2-0",
       "forVersion": "0.6.2"

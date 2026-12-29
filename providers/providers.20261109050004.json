@@ -2412,7 +2412,7 @@
       {
         "id": "ByteDance/Seed-2.0-code",
         "input": 0.5,
-        "output": 3,
+        "output": 3.0,
         "cache": 0.1,
         "contextWindow": 256000,
         "capabilities": {
@@ -2423,7 +2423,7 @@
       {
         "id": "ByteDance/Seed-2.0-pro",
         "input": 0.5,
-        "output": 3,
+        "output": 3.0,
         "cache": 0.1,
         "contextWindow": 256000,
         "capabilities": {
@@ -2487,7 +2487,7 @@
       {
         "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo",
         "input": 0.3,
-        "output": 1,
+        "output": 1.0,
         "cache": 0.1,
         "contextWindow": 262144
       },
@@ -2561,7 +2561,7 @@
       {
         "id": "Qwen/Qwen3.5-35B-A3B",
         "input": 0.14,
-        "output": 1,
+        "output": 1.0,
         "cache": 0.05,
         "contextWindow": 262144,
         "capabilities": {
@@ -2572,7 +2572,7 @@
       {
         "id": "Qwen/Qwen3.5-397B-A17B",
         "input": 0.45,
-        "output": 3,
+        "output": 3.0,
         "cache": 0.22,
         "contextWindow": 262144,
         "capabilities": {
@@ -2709,8 +2709,8 @@
       },
       {
         "id": "anthropic/claude-fable-5",
-        "input": 10,
-        "output": 50,
+        "input": 10.0,
+        "output": 50.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -2719,8 +2719,8 @@
       },
       {
         "id": "anthropic/claude-haiku-4-5",
-        "input": 1,
-        "output": 5,
+        "input": 1.0,
+        "output": 5.0,
         "contextWindow": 200000,
         "capabilities": {
           "vision": true,
@@ -2729,8 +2729,8 @@
       },
       {
         "id": "anthropic/claude-opus-4-7",
-        "input": 5,
-        "output": 25,
+        "input": 5.0,
+        "output": 25.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -2739,8 +2739,8 @@
       },
       {
         "id": "anthropic/claude-opus-4-8",
-        "input": 5,
-        "output": 25,
+        "input": 5.0,
+        "output": 25.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -2749,8 +2749,8 @@
       },
       {
         "id": "anthropic/claude-opus-5",
-        "input": 5,
-        "output": 25,
+        "input": 5.0,
+        "output": 25.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -2759,8 +2759,8 @@
       },
       {
         "id": "anthropic/claude-opus-5-5",
-        "input": 4,
-        "output": 20,
+        "input": 4.0,
+        "output": 20.0,
         "cache": 0.2,
         "contextWindow": 1000000,
         "capabilities": {
@@ -2770,8 +2770,8 @@
       },
       {
         "id": "anthropic/claude-sonnet-4-6",
-        "input": 3,
-        "output": 15,
+        "input": 3.0,
+        "output": 15.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -2780,8 +2780,8 @@
       },
       {
         "id": "anthropic/claude-sonnet-5",
-        "input": 3,
-        "output": 15,
+        "input": 3.0,
+        "output": 15.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -2790,8 +2790,8 @@
       },
       {
         "id": "anthropic/claude-sonnet-5-5",
-        "input": 2,
-        "output": 10,
+        "input": 2.0,
+        "output": 10.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -2928,7 +2928,7 @@
       {
         "id": "google/gemini-2.5-pro",
         "input": 1.25,
-        "output": 10,
+        "output": 10.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -2947,8 +2947,8 @@
       },
       {
         "id": "google/gemini-3.1-pro",
-        "input": 2,
-        "output": 12,
+        "input": 2.0,
+        "output": 12.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -2958,7 +2958,7 @@
       {
         "id": "google/gemini-3.5-flash",
         "input": 1.5,
-        "output": 9,
+        "output": 9.0,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true,
@@ -3037,17 +3037,6 @@
         "input": 0.09,
         "output": 0.34,
         "cache": 0.05,
-        "contextWindow": 262144,
-        "capabilities": {
-          "vision": true,
-          "thinking": true
-        }
-      },
-      {
-        "id": "inclusionAI/Ling-3.2-flash",
-        "input": 0.3,
-        "output": 0.9,
-        "cache": 0.06,
         "contextWindow": 262144,
         "capabilities": {
           "vision": true,
@@ -3297,6 +3286,15 @@
         }
       },
       {
+        "id": "salesforce-sovereign-intelligence/SOV-Omni-1-Mini",
+        "input": 0.2,
+        "output": 0.4,
+        "contextWindow": 32768,
+        "capabilities": {
+          "thinking": true
+        }
+      },
+      {
         "id": "sentence-transformers/all-MiniLM-L12-v2",
         "input": 0.005,
         "output": 0,
@@ -3380,17 +3378,6 @@
         }
       },
       {
-        "id": "tencent/Hy4-flash",
-        "input": 0.07,
-        "output": 0.281,
-        "cache": 0.003,
-        "contextWindow": 1048576,
-        "capabilities": {
-          "vision": true,
-          "thinking": true
-        }
-      },
-      {
         "id": "tencent/Hy4.1-flash",
         "input": 0.056,
         "output": 0.2248,
@@ -3433,7 +3420,7 @@
       {
         "id": "thinkingmachines/Inkling-2-Small",
         "input": 0.3,
-        "output": 1,
+        "output": 1.0,
         "cache": 0.03,
         "contextWindow": 1048576,
         "capabilities": {
@@ -3444,7 +3431,7 @@
       {
         "id": "zai-org/GLM-4.6",
         "input": 0.5,
-        "output": 2,
+        "output": 2.0,
         "cache": 0.1,
         "contextWindow": 202752,
         "capabilities": {

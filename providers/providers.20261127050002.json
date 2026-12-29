@@ -5,39 +5,48 @@
       {
         "id": "gpt-6-astra-law",
         "input": 10,
-        "output": 50
+        "output": 50,
+        "cache": 1
       },
       {
         "id": "gpt-6.2-astra-law",
         "input": 8,
-        "output": 40
+        "output": 40,
+        "cache": 0.4,
+        "cacheWrite": 10
       },
       {
         "id": "gpt-rosalind-discovery",
         "input": 5,
-        "output": 25
+        "output": 25,
+        "cache": 0.5
       },
       {
         "id": "gpt-rosalind-research",
         "input": 5,
-        "output": 25
+        "output": 25,
+        "cache": 0.5
       },
       {
         "id": "gpt-6-rosalind",
         "input": 10,
-        "output": 50
+        "output": 50,
+        "cache": 1,
+        "cacheWrite": 12.5
       },
       {
         "id": "gpt-6-cyber",
         "input": 20,
-        "output": 100
+        "output": 100,
+        "cache": 2,
+        "cacheWrite": 25
       },
       {
         "id": "gpt-6.3-astra",
         "input": 8,
         "output": 40,
         "cache": 0.4,
-        "cacheWrite": 10.0
+        "cacheWrite": 10
       },
       {
         "id": "gpt-6.2-sol",
@@ -552,7 +561,7 @@
         "input": 8,
         "output": 40,
         "cache": 0.2,
-        "cacheWrite": 10.0,
+        "cacheWrite": 10,
         "contextWindow": 1000000
       },
       {
@@ -782,7 +791,8 @@
         "capabilities": {
           "thinking": true,
           "vision": true
-        }
+        },
+        "deprecated": true
       },
       {
         "id": "claude-haiku-4-5",
@@ -933,7 +943,8 @@
         "capabilities": {
           "thinking": true,
           "vision": true
-        }
+        },
+        "deprecated": true
       },
       {
         "id": "claude-haiku-4-5",
@@ -1003,7 +1014,7 @@
         "id": "gemini-4-carbon",
         "input": 4,
         "output": 20,
-        "cache": 0.1
+        "cache": 0.2
       },
       {
         "id": "gemini-omni-1.2-flash",
@@ -1169,17 +1180,20 @@
       {
         "id": "deepseek-v4.1-flash-1017",
         "input": 0.3,
-        "output": 1.2
+        "output": 1.2,
+        "cache": 0.007
       },
       {
         "id": "mistral-5-flash",
         "input": 0.21,
-        "output": 0.6
+        "output": 0.6,
+        "cache": 0.025
       },
       {
         "id": "mistral-5-nano",
         "input": 0.105,
-        "output": 0.3
+        "output": 0.3,
+        "cache": 0.0125
       },
       {
         "id": "mistral-large-4",
@@ -1343,7 +1357,8 @@
       {
         "id": "aya-expanse-8b",
         "input": 0.5,
-        "output": 1.5
+        "output": 1.5,
+        "deprecated": true
       },
       {
         "id": "aya-expanse-32b",
@@ -1684,7 +1699,7 @@
         "id": "deepseek-flash",
         "input": 0.3,
         "output": 1.2,
-        "cache": 0.003,
+        "cache": 0.006,
         "contextWindow": 1000000,
         "capabilities": {
           "vision": true
@@ -1713,7 +1728,7 @@
         "id": "deepseek-v4-pro",
         "input": 1.32,
         "output": 3.96,
-        "cache": 0.022,
+        "cache": 0.044,
         "contextWindow": 1000000
       },
       {
@@ -1840,7 +1855,8 @@
       {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "input": 0.24,
-        "output": 0.96
+        "output": 0.96,
+        "cache": 0.0048
       },
       {
         "id": "gpt-oss-120b",
@@ -1993,7 +2009,7 @@
         "id": "zai-org/GLM-5.3",
         "input": 1.26,
         "output": 3.96,
-        "cache": 0.26,
+        "cache": 0.234,
         "contextWindow": 1048575
       },
       {
@@ -2047,7 +2063,8 @@
         "id": "sonar",
         "input": 0.25,
         "output": 2.5,
-        "contextWindow": 127000
+        "contextWindow": 127000,
+        "cache": 0.0625
       },
       {
         "id": "sonar-pro",
@@ -2243,9 +2260,9 @@
     "models": [
       {
         "id": "google/gemini-4-argon-preview",
-        "input": 2,
-        "output": 10,
-        "cache": 0.1
+        "input": 4,
+        "output": 20,
+        "cache": 0.2
       },
       {
         "id": "google/gemini-3.8-flash",
